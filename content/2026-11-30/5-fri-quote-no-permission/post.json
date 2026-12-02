@@ -1,0 +1,35 @@
+{
+  "id": "2026-12-04-quote-no-permission",
+  "format": "carousel",
+  "pillar": "Permission",
+  "library": "q-no-permission",
+  "publish_at": "2026-12-04T19:30:00+01:00",
+  "platforms": [
+    "instagram",
+    "facebook",
+    "x",
+    "tiktok",
+    "telegram"
+  ],
+  "series_label": "PERMISSION",
+  "slides": [
+    {
+      "type": "quote",
+      "quote": "You don’t need anyone’s permission *to feel good.*",
+      "attribution": "— INTIMOVA"
+    }
+  ],
+  "captions": {
+    "instagram": "You don’t need anyone’s permission to feel good.\n\nNot a partner’s. Not a relative’s. Not the version of you that learned to be quiet about it. Your own body, your own pleasure, your own call.\n\nTag someone who needs to read this tonight.\n\n#Intimova #NoShame #PleasureIsSelfCare #SelfLove #Permission #SexualWellness",
+    "facebook": "You don’t need anyone’s permission to feel good.\n\nNot a partner’s. Not a relative’s. Not the version of you that learned to be quiet about it. Your own body, your own pleasure, your own call.\n\nTag someone who needs to read this tonight.",
+    "x": "You don’t need anyone’s permission to feel good.\n\nNot a partner’s. Not a relative’s. Not the version of you that learned to be quiet about it. 🤍",
+    "tiktok_title": "You don’t need anyone’s permission to feel good",
+    "tiktok": "Not a partner’s. Not a relative’s. Not the version of you that learned to be quiet about it. Your body, your pleasure, your call. #Intimova #NoShame #SelfLove #PleasureIsSelfCare"
+  },
+  "safety": {
+    "explicit": false,
+    "health_claim": false,
+    "clear_faces": false
+  },
+  "ai_generated": false
+}

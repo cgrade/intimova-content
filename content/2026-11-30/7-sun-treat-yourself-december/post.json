@@ -1,0 +1,68 @@
+{
+  "id": "2026-12-06-treat-yourself-december",
+  "format": "carousel",
+  "pillar": "Product guide",
+  "library": "treat-yourself-december",
+  "product": {
+    "slug": "rose-air-pulse",
+    "price": 25000
+  },
+  "publish_at": "2026-12-06T19:30:00+01:00",
+  "platforms": [
+    "instagram",
+    "facebook",
+    "x",
+    "tiktok",
+    "telegram"
+  ],
+  "series_label": "PRODUCT GUIDE",
+  "last_footer": "DISCREET DELIVERY · INTIMOVA.NG",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "DECEMBER",
+      "headline": "You bought for everyone else *all year.*",
+      "lead": "End it with one for you. Swipe."
+    },
+    {
+      "type": "product",
+      "slug": "rose-air-pulse",
+      "name": "The Rose — Air-Pulse",
+      "headline": "Soft pulses of air instead of pressing or rubbing. *Hands-free, whisper-quiet.*",
+      "price": 25000
+    },
+    {
+      "type": "text",
+      "kicker": "WHY THIS ONE",
+      "headline": "Gentler than vibration. *More diffuse.*",
+      "body": "Air-pulse toys suit people who find direct vibration too intense — a soft, enveloping suction rather than a buzz. Beginner-friendly, and intuitive from the first time.",
+      "note": "₦25,000 on intimova.ng (was ₦32,000)."
+    },
+    {
+      "type": "text",
+      "kicker": "WHAT IT’S MADE OF",
+      "headline": "Body-safe silicone *and ABS.*",
+      "body": "Phthalate-free and IPX7 waterproof, as stated by the manufacturer. Rechargeable, with a travel lock and multiple intensities. Warm water and a toy-safe cleanser; water-based lubricant only.",
+      "note": "Details from the product page on intimova.ng."
+    },
+    {
+      "type": "takeaway",
+      "kicker": "DISCREET DELIVERY",
+      "headline": "Plain, unbranded packaging. *Always.*",
+      "lead": "Nationwide delivery from ₦6,000, quoted exactly at checkout. Wrong or faulty? Tell us within 2 days and we replace it free."
+    }
+  ],
+  "captions": {
+    "instagram": "You bought for everyone else all year. End it with one for you. 🌹\n\nThe Rose — Air-Pulse uses soft pulses of air instead of pressing or rubbing: a gentle, enveloping suction that’s hands-free and whisper-quiet. If direct vibration has ever felt too intense, this is the gentler, more diffuse alternative — and it’s intuitive from the very first time.\n\nBody-safe silicone and ABS, phthalate-free and IPX7 waterproof as stated by the manufacturer. Rechargeable, with a travel lock and multiple intensities. Clean with warm water and a toy-safe cleanser, and use water-based lubricant only.\n\n₦25,000 at intimova.ng, down from ₦32,000. Delivered nationwide in plain, unbranded packaging. Link in bio.\n\n#Intimova #SexualWellness #PleasureIsSelfCare #SelfLove #BodySafe #December",
+    "facebook": "You bought for everyone else all year. End it with one for you. 🌹\n\nThe Rose — Air-Pulse uses soft pulses of air instead of pressing or rubbing: a gentle, enveloping suction that’s hands-free and whisper-quiet. If direct vibration has ever felt too intense, this is the gentler alternative, and it’s beginner-friendly.\n\nBody-safe silicone and ABS, phthalate-free and IPX7 waterproof as stated by the manufacturer. Rechargeable, travel lock, multiple intensities. Water-based lubricant only.\n\n₦25,000, down from ₦32,000, delivered nationwide in plain, unbranded packaging: https://intimova.ng/product/rose-air-pulse",
+    "x": "You bought for everyone else all year. End it with one for you.\n\nThe Rose — Air-Pulse: soft pulses of air instead of vibration. Hands-free, whisper-quiet, body-safe silicone.\n\nPlain, unbranded delivery nationwide. 🌹",
+    "tiktok_title": "End the year with one for you",
+    "tiktok": "You bought for everyone else all year. Soft pulses of air instead of vibration: hands-free, whisper-quiet, body-safe. #Intimova #SexualWellness #SelfLove #December"
+  },
+  "safety": {
+    "explicit": false,
+    "health_claim": false,
+    "clear_faces": false
+  },
+  "ai_generated": false
+}
