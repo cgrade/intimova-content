@@ -750,5 +750,35 @@
       "url": "https://github.com/cgrade/intimova-content/issues/47",
       "at": "2026-12-03T18:32:18.091Z"
     }
+  },
+  "2026-12-04-quote-no-permission": {
+    "instagram": {
+      "attempts": 1,
+      "last_try": "2026-12-04T18:31:30.616Z",
+      "done": true,
+      "at": "2026-12-04T18:31:47.424Z",
+      "id": "18100134788243048"
+    },
+    "facebook": {
+      "attempts": 1,
+      "last_try": "2026-12-04T18:31:47.425Z",
+      "done": true,
+      "at": "2026-12-04T18:31:51.472Z",
+      "id": "807405089406641_1502906608607921"
+    },
+    "telegram": {
+      "attempts": 1,
+      "last_try": "2026-12-04T18:31:51.472Z",
+      "done": true,
+      "at": "2026-12-04T18:31:52.248Z",
+      "id": "195"
+    },
+    "tiktok_manual": {
+      "attempts": 1,
+      "notified": true,
+      "issue": 48,
+      "url": "https://github.com/cgrade/intimova-content/issues/48",
+      "at": "2026-12-04T18:31:52.825Z"
+    }
   }
 }
