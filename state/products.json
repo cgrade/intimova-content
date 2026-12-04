@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-28T15:28:45.915Z",
+  "fetched_at": "2026-12-04T05:06:36.304Z",
   "products": {
     "rose-air-pulse": {
       "slug": "rose-air-pulse",
@@ -31,8 +31,8 @@
       "name": "The Rose Duo — Flutter & Vibration",
       "price": 35000,
       "currency": "NGN",
-      "inStock": true,
-      "availability": "InStock",
+      "inStock": false,
+      "availability": "LimitedAvailability",
       "url": "https://intimova.ng/product/rose-duo",
       "images": [
         "https://tzpxtkfosjdjnrejordi.supabase.co/storage/v1/object/public/intimova/uploads/mr6d52a8-01y9sv.jpg",
@@ -53,7 +53,7 @@
     },
     "bullet-rechargeable": {
       "slug": "bullet-rechargeable",
-      "name": "The Bullet — Rechargeable",
+      "name": "Rechargeable Bullet Vibrator",
       "price": 15000,
       "currency": "NGN",
       "inStock": true,
