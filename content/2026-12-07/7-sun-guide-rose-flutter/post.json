@@ -1,0 +1,66 @@
+{
+  "id": "2026-12-13-guide-rose-flutter",
+  "format": "carousel",
+  "pillar": "Product guide",
+  "library": "rose-flutter-guide",
+  "product": {
+    "slug": "rose-flutter",
+    "price": 25000
+  },
+  "publish_at": "2026-12-13T19:30:00+01:00",
+  "platforms": [
+    "instagram",
+    "facebook",
+    "x",
+    "tiktok",
+    "telegram"
+  ],
+  "series_label": "PRODUCT GUIDE",
+  "last_footer": "DISCREET DELIVERY · INTIMOVA.NG",
+  "slides": [
+    {
+      "type": "cover",
+      "headline": "Not everyone wants *strong and fast.*",
+      "lead": "A guide to the Rose — Flutter. Swipe."
+    },
+    {
+      "type": "text",
+      "kicker": "HOW IT FEELS",
+      "headline": "A soft, *fluttering sensation.*",
+      "body": "Warm, teasing and unhurried. Multiple rhythms and a quiet motor, so you explore at your own pace.",
+      "note": "₦25,000 on intimova.ng (was ₦32,000)."
+    },
+    {
+      "type": "text",
+      "kicker": "WHO IT SUITS",
+      "headline": "If suction feels *too intense.*",
+      "body": "The Flutter is a gentler alternative to air-pulse suction. Made for her, and beginner-friendly."
+    },
+    {
+      "type": "text",
+      "kicker": "WHAT IT’S MADE OF",
+      "headline": "Body-safe silicone *and ABS.*",
+      "body": "Phthalate-free and IPX6 splash-proof, as stated by the manufacturer. USB-rechargeable. Rinse after use; water-based lubricant only.",
+      "note": "Details from the product page on intimova.ng."
+    },
+    {
+      "type": "takeaway",
+      "kicker": "DISCREET DELIVERY",
+      "headline": "Plain, unbranded packaging. *Always.*",
+      "lead": "Nationwide delivery from ₦6,000, quoted exactly at checkout. Wrong or faulty? Tell us within 2 days and we replace it free."
+    }
+  ],
+  "captions": {
+    "instagram": "Not everyone wants strong and fast. 🌹\n\nThe Rose — Flutter is a soft, fluttering sensation: warm, teasing and unhurried, with multiple rhythms and a quiet motor. If suction has ever felt too intense, it’s the gentler alternative. Made for her, and beginner-friendly.\n\nBody-safe silicone and ABS, phthalate-free and IPX6 splash-proof as stated by the manufacturer. USB-rechargeable. Rinse after use, and use water-based lubricant only.\n\n₦25,000 at intimova.ng, down from ₦32,000. Delivered nationwide in plain, unbranded packaging. Link in bio.\n\n#Intimova #SexualWellness #PleasureIsSelfCare #SelfLove #BodySafe #NoShame",
+    "facebook": "Not everyone wants strong and fast. 🌹\n\nThe Rose — Flutter is a soft, fluttering sensation: warm, teasing and unhurried, with multiple rhythms and a quiet motor. If suction has ever felt too intense, it’s the gentler alternative. Made for her, and beginner-friendly.\n\nBody-safe silicone and ABS, phthalate-free and IPX6 splash-proof as stated by the manufacturer. USB-rechargeable. Water-based lubricant only.\n\n₦25,000, down from ₦32,000, delivered nationwide in plain, unbranded packaging: https://intimova.ng/product/rose-flutter",
+    "x": "Not everyone wants strong and fast.\n\nThe Rose — Flutter: a soft, fluttering sensation, gentler than suction. Quiet, rechargeable, body-safe silicone.\n\nPlain, unbranded delivery nationwide. 🌹",
+    "tiktok_title": "Not everyone wants strong and fast",
+    "tiktok": "A soft, fluttering sensation, gentler than suction. Quiet, rechargeable, body-safe silicone. Plain delivery nationwide. #Intimova #SexualWellness #SelfLove #NoShame"
+  },
+  "safety": {
+    "explicit": false,
+    "health_claim": false,
+    "clear_faces": false
+  },
+  "ai_generated": false
+}
