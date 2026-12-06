@@ -1,0 +1,76 @@
+{
+  "id": "2026-12-10-news-festive-scams",
+  "format": "carousel",
+  "pillar": "Shop and trust",
+  "news": {
+    "headline": "Festive Fraud Alert: 7 Scams To Watch This December",
+    "outlet": "Brand Spur",
+    "published": "2026-12-01",
+    "url": "https://brandspurng.com/2026/12/01/festive-fraud-alert-december-scams/"
+  },
+  "publish_at": "2026-12-10T19:30:00+01:00",
+  "platforms": [
+    "instagram",
+    "facebook",
+    "x",
+    "tiktok",
+    "telegram"
+  ],
+  "series_label": "IN THE NEWS · SHOP SAFE",
+  "last_footer": "DISCREET DELIVERY · INTIMOVA.NG",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "IN THE NEWS",
+      "headline": "December deals are here. *So are the fake stores.*",
+      "lead": "What to check before you pay. Swipe."
+    },
+    {
+      "type": "fact",
+      "number": "₦25.85",
+      "statement": "billion naira lost to fraud in Nigeria in 2025, down 51% from ₦52.26bn in 2024. Mobile and online platforms remain particularly vulnerable.",
+      "detail": "Festive periods are when fraud tends to rise, the CBN’s own assessment says.",
+      "source": "Source: CBN figures, reported by Brand Spur, 1 Dec 2026."
+    },
+    {
+      "type": "text",
+      "kicker": "RED FLAGS",
+      "headline": "Too cheap. Too urgent. *Too clickable.*",
+      "body": "Fake sellers advertise unrealistic discounts, take payment and never deliver. Phishing links and cloned bank pages ask you to “verify” your account. Sellers get fake payment screenshots instead of real money.",
+      "note": "Source: Brand Spur, 1 Dec 2026, citing CBN warnings."
+    },
+    {
+      "type": "text",
+      "kicker": "BEFORE YOU PAY",
+      "headline": "Check the seller. *Then check again.*",
+      "body": "Don’t click links you weren’t expecting, and never share your PIN, password or BVN. Check a seller’s credibility before you transfer. If your details are exposed, call your bank straight away.",
+      "note": "Source: Brand Spur, 1 Dec 2026, citing CBN warnings."
+    },
+    {
+      "type": "text",
+      "kicker": "HOW INTIMOVA DOES IT",
+      "headline": "Nothing to hide. *Check us yourself.*",
+      "body": "Intimova trades as Intimova Hub, registered with the Corporate Affairs Commission as BN-9723657: search the CAC register. Every product page names what the item is made of, and a real person answers on WhatsApp before you order.",
+      "note": "From intimova.ng product pages."
+    },
+    {
+      "type": "takeaway",
+      "kicker": "THE TAKEAWAY",
+      "headline": "A real store is *happy to be checked.*",
+      "lead": "Send this to the friend doing all their Christmas shopping online."
+    }
+  ],
+  "captions": {
+    "instagram": "December deals are here. So are the fake stores. 🛍️\n\nThe CBN recorded ₦25.85bn in fraud losses in 2025, down 51% from ₦52.26bn in 2024, and says mobile and online platforms remain particularly vulnerable. Festive periods are when fraud tends to rise (CBN figures, reported by Brand Spur, 1 Dec 2026).\n\nRed flags to watch this month:\n• Unrealistic discounts from sellers you can’t check, who take payment and never deliver\n• Links asking you to “verify” or “reactivate” your bank account\n• Fake payment screenshots instead of real money\n\nBefore you pay: don’t click links you weren’t expecting, never share your PIN, password or BVN, and check the seller first. If your details are exposed, call your bank immediately.\n\nAnd check us too. Intimova trades as Intimova Hub, registered with the Corporate Affairs Commission as BN-9723657. Every product page names what the item is made of, and a real person answers on WhatsApp before you order.\n\nA real store is happy to be checked.\n\n#InTheNews #ShopSafe #ScamAlert #OnlineShopping #Nigeria #Intimova",
+    "facebook": "December deals are here. So are the fake stores. 🛍️\n\nThe CBN recorded ₦25.85bn in fraud losses in 2025, down 51% from 2024, and says online platforms remain particularly vulnerable, with fraud tending to rise over the festive period (reported by Brand Spur, 1 Dec 2026).\n\nRed flags: unrealistic discounts from sellers you can’t check, links asking you to “verify” your bank account, and fake payment screenshots. Never share your PIN, password or BVN, and call your bank straight away if your details are exposed.\n\nCheck us too: Intimova trades as Intimova Hub, CAC registration BN-9723657. A real store is happy to be checked.\n\nSource: https://brandspurng.com/2026/12/01/festive-fraud-alert-december-scams/",
+    "x": "December deals are here. So are the fake stores.\n\nThe CBN recorded ₦25.85bn in fraud losses in 2025 (via Brand Spur). Red flags: unreal discounts, “verify your account” links, fake payment screenshots.\n\nNever share your PIN or BVN. 🛍️",
+    "tiktok_title": "December deals are here. So are the fake stores.",
+    "tiktok": "₦25.85bn lost to fraud in Nigeria in 2025 (CBN, via Brand Spur, 1 Dec 2026). Watch for unreal discounts, “verify” links and fake payment screenshots. #ShopSafe #ScamAlert #OnlineShopping #Intimova"
+  },
+  "safety": {
+    "explicit": false,
+    "health_claim": false,
+    "clear_faces": false
+  },
+  "ai_generated": false
+}
