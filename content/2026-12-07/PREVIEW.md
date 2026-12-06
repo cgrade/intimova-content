@@ -5,9 +5,9 @@ Merge this pull request to approve the week. Comment on anything you want change
 | When (Lagos) | Post | Format | Platforms |
 | --- | --- | --- | --- |
 | Mon 7 Dec, 19:30 | 2026-12-07-myth-orgasm-gap | carousel | instagram, facebook, x, tiktok, telegram |
-| Tue 8 Dec, 19:30 | 2026-12-08-carousel-slow-the-start | carousel | instagram, facebook, x, tiktok, telegram |
+| Tue 8 Dec, 19:30 | 2026-12-08-news-family-planning | carousel | instagram, facebook, x, tiktok, telegram |
 | Wed 9 Dec, 19:30 | 2026-12-09-temi-part1 | reel | instagram, facebook, x, tiktok, telegram |
-| Thu 10 Dec, 19:30 | 2026-12-10-ask-finish-too-fast | carousel | instagram, facebook, x, tiktok, telegram |
+| Thu 10 Dec, 19:30 | 2026-12-10-news-festive-scams | carousel | instagram, facebook, x, tiktok, telegram |
 | Fri 11 Dec, 19:30 | 2026-12-11-quote-home-is-you | carousel | instagram, facebook, x, tiktok, telegram |
 | Sat 12 Dec, 19:30 | 2026-12-12-tip-dry-no-shame | carousel | instagram, facebook, x, tiktok, telegram |
 | Sun 13 Dec, 19:30 | 2026-12-13-guide-rose-flutter | carousel | instagram, facebook, x, tiktok, telegram |
@@ -52,39 +52,37 @@ Safety: explicit no ✅ · health claim yes, sourced ✅ · clear faces no ✅
 
 From the library: `orgasm-gap`
 
-## Tue 8 Dec, 19:30 · 2026-12-08-carousel-slow-the-start
+## Tue 8 Dec, 19:30 · 2026-12-08-news-family-planning
 
-<img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-07/public/2026-12-07/2-tue-carousel-slow-the-start/slide-1.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-07/public/2026-12-07/2-tue-carousel-slow-the-start/slide-2.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-07/public/2026-12-07/2-tue-carousel-slow-the-start/slide-3.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-07/public/2026-12-07/2-tue-carousel-slow-the-start/slide-4.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-07/public/2026-12-07/2-tue-carousel-slow-the-start/slide-5.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-07/public/2026-12-07/2-tue-carousel-slow-the-start/slide-6.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-07/public/2026-12-07/2-tue-carousel-slow-the-start/slide-7.jpg?raw=true" width="200">
+<img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-07/public/2026-12-07/2-tue-news-family-planning/slide-1.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-07/public/2026-12-07/2-tue-news-family-planning/slide-2.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-07/public/2026-12-07/2-tue-news-family-planning/slide-3.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-07/public/2026-12-07/2-tue-news-family-planning/slide-4.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-07/public/2026-12-07/2-tue-news-family-planning/slide-5.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-07/public/2026-12-07/2-tue-news-family-planning/slide-6.jpg?raw=true" width="200">
 
 **Instagram**
 
-> Most couples rush the best part. 🕯️
+> Still think family planning is something to whisper about? 🤍
 > 
-> Arousal begins in the head, long before the bedroom: a flirty text, a lingering touch, a compliment during the day.
+> Nigeria recorded 5.3 million new family planning acceptors between January and September 2026, UNFPA announced on 3 Dec at the 9th Nigeria Family Planning Conference in Abuja.
 > 
-> Then slow down. Tease before you touch. Use your words: ask what they like, say what you want, and notice their breathing. Take turns focusing entirely on each other. And don’t break a good build: there’s no clock to beat.
+> UNFPA’s Nigeria representative, Muriel Mafico, said a traditional ruler from Sokoto told her family planning, once taboo in some communities, is now openly discussed in mosques.
 > 
-> It’s not the warm-up. It’s the point.
+> Modern contraceptive use among married women rose from 12% in 2018 to 15% in 2024 (Nigeria Demographic and Health Survey 2023–24). The target is at least 27% by 2030, and funding gaps, stock-outs and misconceptions still stand in the way.
 > 
-> Save this for tonight. Full guide: link in bio.
+> Have a question about your options? Ask a doctor, a nurse or a health facility, not the group chat. It’s an ordinary question about your own body.
 > 
-> #Intimova #Couples #Intimacy #SexualWellness #NoShame #Relationships
+> Source: Premium Times, 4 Dec 2026, reporting UNFPA Nigeria.
+> 
+> #InTheNews #FamilyPlanning #ReproductiveHealth #NoShame #SexualWellness #Intimova
 
 **X**
 
-> Most couples rush the best part.
+> Nigeria recorded 5.3 million new family planning acceptors from January to September 2026, says UNFPA (Premium Times, 4 Dec).
 > 
-> Start in the day with a flirty text. Tease before you touch. Ask, and listen. Take turns.
-> 
-> It’s not the warm-up. It’s the point. 🕯️
+> Once taboo, now discussed openly. Got questions? Ask a doctor or nurse, not the group chat. 🤍
 
-**TikTok** · Most couples rush the best part
+**TikTok** · 5.3 million new family planning acceptors in 9 months
 
-> Start in the day. Tease before you touch. Use your words. Take turns. It’s not the warm-up, it’s the point. #Intimova #Couples #Intimacy #NoShame
+> 5.3 million new family planning acceptors in Nigeria, Jan–Sep 2026 (UNFPA, via Premium Times, 4 Dec 2026). Questions? Ask a doctor or nurse. #InTheNews #FamilyPlanning #NoShame #Intimova
 
-Safety: explicit no ✅ · health claim none · clear faces no ✅
-
-From the library: `slow-the-start`
+Safety: explicit no ✅ · health claim yes, sourced ✅ · clear faces no ✅
 
 ## Wed 9 Dec, 19:30 · 2026-12-09-temi-part1
 
@@ -122,45 +120,42 @@ Safety: explicit no ✅ · health claim none · clear faces no ✅
 
 From the library: `temi-1`
 
-## Thu 10 Dec, 19:30 · 2026-12-10-ask-finish-too-fast
+## Thu 10 Dec, 19:30 · 2026-12-10-news-festive-scams
 
-<img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-07/public/2026-12-07/4-thu-ask-finish-too-fast/slide-1.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-07/public/2026-12-07/4-thu-ask-finish-too-fast/slide-2.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-07/public/2026-12-07/4-thu-ask-finish-too-fast/slide-3.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-07/public/2026-12-07/4-thu-ask-finish-too-fast/slide-4.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-07/public/2026-12-07/4-thu-ask-finish-too-fast/slide-5.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-07/public/2026-12-07/4-thu-ask-finish-too-fast/slide-6.jpg?raw=true" width="200">
+<img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-07/public/2026-12-07/4-thu-news-festive-scams/slide-1.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-07/public/2026-12-07/4-thu-news-festive-scams/slide-2.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-07/public/2026-12-07/4-thu-news-festive-scams/slide-3.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-07/public/2026-12-07/4-thu-news-festive-scams/slide-4.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-07/public/2026-12-07/4-thu-news-festive-scams/slide-5.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-07/public/2026-12-07/4-thu-news-festive-scams/slide-6.jpg?raw=true" width="200">
 
 **Instagram**
 
-> “Why do I finish so fast?”
+> December deals are here. So are the fake stores. 🛍️
 > 
-> The question people are too shy to ask. Here’s the honest answer.
+> The CBN recorded ₦25.85bn in fraud losses in 2025, down 51% from ₦52.26bn in 2024, and says mobile and online platforms remain particularly vulnerable. Festive periods are when fraud tends to rise (CBN figures, reported by Brand Spur, 1 Dec 2026).
 > 
-> Finishing sooner than you’d like is extremely common, especially when you’re anxious, over-excited or out of practice. Nerves and pressure are the usual causes, not a flaw in you.
+> Red flags to watch this month:
+> • Unrealistic discounts from sellers you can’t check, who take payment and never deliver
+> • Links asking you to “verify” or “reactivate” your bank account
+> • Fake payment screenshots instead of real money
 > 
-> And it’s a skill you can build. Simple techniques like stop–start have been tested in randomised trials: two trials reported men lasting roughly 7–9 minutes longer than men on a waiting list, with no side effects reported.
+> Before you pay: don’t click links you weren’t expecting, never share your PIN, password or BVN, and check the seller first. If your details are exposed, call your bank immediately.
 > 
-> If it’s new, persistent and genuinely distressing, or comes with other symptoms, see a doctor. The cause is often straightforward.
+> And check us too. Intimova trades as Intimova Hub, registered with the Corporate Affairs Commission as BN-9723657. Every product page names what the item is made of, and a real person answers on WhatsApp before you order.
 > 
-> Slow down. Breathe. Take the pressure off.
+> A real store is happy to be checked.
 > 
-> Full answer: link in bio.
-> 
-> Source: Cooper et al., Sexual Medicine, 2015 (review of 10 trials, several countries).
-> 
-> #AskIntimova #MensHealth #NoShame #SexualWellness #Intimova
+> #InTheNews #ShopSafe #ScamAlert #OnlineShopping #Nigeria #Intimova
 
 **X**
 
-> “Why do I finish so fast?”
+> December deals are here. So are the fake stores.
 > 
-> Extremely common: nerves, over-excitement, being out of practice. Not a flaw.
+> The CBN recorded ₦25.85bn in fraud losses in 2025 (via Brand Spur). Red flags: unreal discounts, “verify your account” links, fake payment screenshots.
 > 
-> It’s a skill you can build: stop–start has been tested in randomised trials (Cooper et al., 2015). 🤍
+> Never share your PIN or BVN. 🛍️
 
-**TikTok** · Why do I finish so fast?
+**TikTok** · December deals are here. So are the fake stores.
 
-> The question people are too shy to ask. It’s extremely common: nerves and pressure, not a flaw. And it’s a skill you can build (Cooper et al., 2015). #AskIntimova #MensHealth #NoShame #Intimova
+> ₦25.85bn lost to fraud in Nigeria in 2025 (CBN, via Brand Spur, 1 Dec 2026). Watch for unreal discounts, “verify” links and fake payment screenshots. #ShopSafe #ScamAlert #OnlineShopping #Intimova
 
-Safety: explicit no ✅ · health claim yes, sourced ✅ · clear faces no ✅
-
-From the library: `a-finish-too-fast`
+Safety: explicit no ✅ · health claim none · clear faces no ✅
 
 ## Fri 11 Dec, 19:30 · 2026-12-11-quote-home-is-you
 
@@ -265,9 +260,9 @@ How many more weeks each slot can run from `library/` before it needs new materi
 | Day | Slot | Weeks left | On hold for Grade | Next up |
 | --- | --- | --- | --- | --- |
 | Mon | Myth vs fact | 27 | 2 | `intercourse-is-enough` |
-| Tue | Education carousel | 20 | 4 | `rose-air-pulse-explained` |
+| Tue | Education carousel | 21 | 4 | `rose-air-pulse-explained` |
 | Wed | Story reel | 35 | 0 | `temi-2` |
-| Thu | Ask Intimova | 6 | 1 | `a-bank-statement` |
+| Thu | Ask Intimova | 7 | 1 | `a-bank-statement` |
 | Fri | Quote | 9 | 0 | `q-know-what-you-like` |
 | Sat | Tip | 15 | 0 | `t-ya-ask-her` |
 | Sun | Product | 15 | 2 | `bullet-rechargeable-vs-classic` |
@@ -278,18 +273,18 @@ Stock from: snapshot of 2026-12-05T15:34:04.445Z.
 
 ## Notes for Grade
 
-- **How this branch came about.** These seven posts were drafted on 5 Dec by a parallel firing of the Saturday run, which pushed them and rendered the carousels but stopped before rendering the reel or opening a pull request. This run kept every post exactly as drafted. It only rendered Wednesday's reel (Temi part 1, 174.4 s, 20.7 MB, with its score), generated this preview and checked everything: `node engine/validate.mjs` passes for all seven, `npm test` passes, and I looked at every slide and 9 frames of the reel.
-- **Wednesday starts a new series: Temi, "The Parcel", part 1 (`temi-1`).** Temi 26, Seun 28, Aunty Bolanle 54. Nothing explicit. The cliffhanger: the rider and her aunt reach the gate at the same time.
-- **Saturday uses a later tip than the runway named.** `t-ya-ask-her` asks for 6 weeks' space from `a-not-from-sex-alone` (5 Nov), so `t-ya-dry-no-shame` runs instead.
+- **How this branch came about.** The posts were drafted on 5 Dec by a parallel firing of the Saturday run, which never rendered the reel or opened a pull request. This run rendered Wednesday's reel (Temi part 1, 174.4 s, 20.7 MB, with its score) and generated this preview. You then merged #55, which put news on Tuesday and Thursday. All seven posts pass `node engine/validate.mjs` and `npm test`. I looked at every slide and at 9 frames of the reel.
+- **Wednesday starts a new series: Temi, "The Parcel", part 1 (`temi-1`).** Temi is 26, Seun 28, Aunty Bolanle 54. Nothing explicit. The cliffhanger: the rider and her aunt reach the gate at the same time.
+- **Saturday uses a later tip than the runway named.** `t-ya-ask-her` asks for 6 weeks' space from `a-not-from-sex-alone`, which ran on 5 Nov, so `t-ya-dry-no-shame` runs instead.
 - **Sunday's Rose — Flutter follows last Sunday's Rose — Air-Pulse.** It's a different product, so the 4-week rule holds. It has no approved photo, so the guide describes it without showing it. ₦25,000 (was ₦32,000).
-- **Runway:** Thursday's Ask Intimova is at 6 weeks, right on the line, so no new items were added. If the news swap below is merged, `a-finish-too-fast` returns to the library and it goes back up.
+- **Library:** the news posts leave `rose-air-pulse-explained` (Tue) and `a-bank-statement` (Thu) for a later week. No slot is under 6 weeks.
 - Nothing is on hold.
 
 ## News this week
 
-Tuesday and Thursday on this branch are library posts (`slow-the-start`, `a-finish-too-fast`). The earlier run drafted them before your news-slot rules were merged (PR #49, merged 6 Dec), so it didn't use news.
-
-**Optional swap: #55** replaces just those two days with news posts, built and rendered. Merge #55 into this branch first if you want them. Close it to keep the library posts.
-
-- **Tue 8 Dec:** "Nigeria records 5.3 million new family planning acceptors in nine months – UNFPA", *Premium Times*, published 4 Dec 2026. https://www.premiumtimesng.com/health/health-news/930061-nigeria-records-5-3-million-new-family-planning-acceptors-in-nine-months-unfpa.html. Couldn't verify: the NDHS 2023–24 figures (12% to 15%) are as Premium Times reports them.
-- **Thu 10 Dec:** "Festive Fraud Alert: 7 Scams To Watch This December", *Brand Spur*, published 1 Dec 2026. https://brandspurng.com/2026/12/01/festive-fraud-alert-december-scams/. Couldn't verify: the CBN's ₦25.85bn figure is as Brand Spur reports it.
+- **Tue 8 Dec (sexual and reproductive health):** "Nigeria records 5.3 million new family planning acceptors in nine months – UNFPA", *Premium Times*, published 4 Dec 2026. https://www.premiumtimesng.com/health/health-news/930061-nigeria-records-5-3-million-new-family-planning-acceptors-in-nine-months-unfpa.html
+  - Used: 5.3 million new acceptors, Jan–Sep 2026 (UNFPA). Muriel Mafico's account of a Sokoto traditional ruler saying family planning is now discussed in mosques, paraphrased as the article reports it, not quoted. Modern contraceptive use among married women went from 12% in 2018 to 15% in 2024 (NDHS 2023–24), with a target of 27% by 2030. The barriers the article names. I left out the parts on budgets and funding politics.
+  - Couldn't verify: the NDHS figures are as Premium Times reports them.
+- **Thu 10 Dec (shopping safely online):** "Festive Fraud Alert: 7 Scams To Watch This December", *Brand Spur*, published 1 Dec 2026. https://brandspurng.com/2026/12/01/festive-fraud-alert-december-scams/
+  - Used: the CBN's ₦25.85bn fraud losses in 2025, down 51% from ₦52.26bn in 2024. The red flags: fake stores, phishing and cloned bank sites, fake payment screenshots. The CBN's advice. Intimova's CAC registration, the materials named on its product pages and WhatsApp support all come from the 4 Dec snapshot of intimova.ng.
+  - Couldn't verify: the CBN figures are as Brand Spur reports them.
