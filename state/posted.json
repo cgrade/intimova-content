@@ -810,5 +810,35 @@
       "url": "https://github.com/cgrade/intimova-content/issues/51",
       "at": "2026-12-05T18:32:16.018Z"
     }
+  },
+  "2026-12-06-treat-yourself-december": {
+    "instagram": {
+      "attempts": 1,
+      "last_try": "2026-12-06T18:31:19.559Z",
+      "done": true,
+      "at": "2026-12-06T18:32:02.990Z",
+      "id": "18123281924607999"
+    },
+    "facebook": {
+      "attempts": 1,
+      "last_try": "2026-12-06T18:32:02.991Z",
+      "done": true,
+      "at": "2026-12-06T18:32:15.010Z",
+      "id": "807405089406641_1505174291714486"
+    },
+    "telegram": {
+      "attempts": 1,
+      "last_try": "2026-12-06T18:32:15.011Z",
+      "done": true,
+      "at": "2026-12-06T18:32:16.507Z",
+      "id": "201"
+    },
+    "tiktok_manual": {
+      "attempts": 1,
+      "notified": true,
+      "issue": 52,
+      "url": "https://github.com/cgrade/intimova-content/issues/52",
+      "at": "2026-12-06T18:32:17.109Z"
+    }
   }
 }
