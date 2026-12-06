@@ -18,9 +18,9 @@ This repo is Intimova's content pipeline. **For the current state, open items an
    | Day | Post | Format | Library file |
    | --- | --- | --- | --- |
    | Mon | Myth buster | carousel (5 slides: myth, fact, fact or what it means, takeaway) | `myths.json` |
-   | Tue | Education carousel | carousel (6–7 slides, built on one intimova.ng article) | `carousels.json` |
+   | Tue | **News slot:** sexual-health news (see "News slots" below); falls back to the education carousel | carousel (6–7 slides) | news, else `carousels.json` |
    | Wed | Story, next part of the series | reel | `stories.json` |
-   | Thu | Ask Intimova: one question people are too shy to ask | carousel (5–6 slides: the question, the answer, the takeaway) | `asks.json` |
+   | Thu | **News slot:** shopping safely online (see "News slots" below); falls back to Ask Intimova | carousel (5–6 slides) | news, else `asks.json` |
    | Fri | Quote card | carousel (1 slide) | `quotes-tips.json` (quotes) |
    | Sat | Tip, alternating young adults and couples | carousel (5 slides) | `quotes-tips.json` (tips) |
    | Sun | Product showcase or guide | carousel (5 slides) | `products.json` |
@@ -29,7 +29,7 @@ This repo is Intimova's content pipeline. **For the current state, open items an
    Ask Intimova never pretends a follower sent the question: it's "the question people are too shy to ask".
 
    - Record what each post used: `"library": "<item id>"` (story parts are `<series>-<n>`, e.g. `lily-2`).
-   - Facts: only the findings a library item names, in `sources.json`'s wording, with the source on the slide. Carousels: only what the article page says. Products: only what the product page says, with the price from `npm run products`. Claude's cloud runs can't reach intimova.ng, so there read the copies GitHub saves every Saturday morning: `state/site/article-<slug>.txt` and `state/site/product-<slug>.txt` (and `npm run products` falls back to `state/products.json`). Add `"product": { "slug": "...", "price": <naira on the slides> }` so the publisher holds the post if the shop changes.
+   - Facts: only the findings a library item names, in `sources.json`'s wording, with the source on the slide (news posts follow "News slots" below instead). Carousels: only what the article page says. Products: only what the product page says, with the price from `npm run products`. Claude's cloud runs can't reach intimova.ng, so there read the copies GitHub saves every Saturday morning: `state/site/article-<slug>.txt` and `state/site/product-<slug>.txt` (and `npm run products` falls back to `state/products.json`). Add `"product": { "slug": "...", "price": <naira on the slides> }` so the publisher holds the post if the shop changes.
    - Never draft an item whose status is `hold` or `website-only`. If a slot has nothing ready, skip it and say so in the pull request.
    - All posts go out at 19:30 Lagos time unless Grade changes it.
    - Every post lists `"platforms": ["instagram", "facebook", "x", "tiktok", "telegram"]`. The Telegram channel gets the Facebook caption, so keep that one free of "link in bio"; under 1,024 characters it stays in one message (longer, the full text follows as a reply).
@@ -48,12 +48,39 @@ This repo is Intimova's content pipeline. **For the current state, open items an
    REPO_URL=https://github.com/<owner>/intimova-content BRANCH=week/<week> npm run preview -- content/<week>
    ```
    Look at every rendered slide and at least 6 frames of each reel before opening the pull request. The preview ends with the library runway.
-8. Commit to the branch `week/<week>`, push, and open a pull request titled `Intimova: week of <D Month>`, with `content/<week>/PREVIEW.md` as its description.
+8. Commit to the branch `week/<week>`, push, and open a pull request titled `Intimova: week of <D Month>`, with `content/<week>/PREVIEW.md` as its description. End the description with a "News this week" section: for each news post, the headline, outlet, publish date and link, and anything you couldn't verify. If a news slot fell back to the library, say why.
 9. Add a line to the Intimova work log in the roadmap doc.
+
+## News slots: Tuesday and Thursday
+
+Two posts a week build on real, recent news (Grade, 4 Dec 2026), so the feed reacts to what's happening. The other five days stay on the library. A news post never pads: if there's no good story, the day falls back to the library item the runway names.
+
+| Day | News topic | Shape | Fallback |
+| --- | --- | --- | --- |
+| Tue | Sexual and reproductive health | Education carousel, 6–7 slides: cover (a hook question), the fact with its source, what it means, one practical tip, takeaway | the Tue item from `carousels.json` |
+| Thu | Shopping safely online: e-commerce, payments, delivery, consumer protection, scams | Carousel, 5–6 slides: the news, the red flags or what it means, how Intimova handles it, takeaway | the Thu item from `asks.json` |
+
+**Research**
+
+1. Use the web search tools (WebSearch, or the Firecrawl tools when they're available). Look for news published in the 7 days before the run, Africa/Lagos time.
+2. Search in this order: Nigerian sexual wellness, then Nigerian sexual and reproductive health (Tue) or Nigerian online retail, payments and delivery (Thu), then African news. Use global news only when local news is thin, and label it "global" on the slide and in the caption.
+3. Open every article you use and confirm its publish date on the page. Skip anything you can't date, or that is older than 7 days.
+4. Skip crime, sexual violence and abuse, scandals, celebrity gossip, politics, anything involving under-18s, and anything that would need explicit wording.
+5. Skip a story already used: check `news.url` on the posts of the last 8 weeks.
+6. Pick one story per slot. If none is good enough, use the fallback and say why in the pull request.
+
+**Writing**
+
+- Facts and figures come only from the linked article, with the outlet and date on the slide: `source` on a fact slide, `note` on a text slide. For example: "Source: Daily Trust, 1 Dec 2026, citing NACA's 2024 programme review."
+- When the article reports someone else's data, name both ("CBN figures, reported by Brand Spur"). Don't use figures from opinion or contributor columns unless the original source is named.
+- Quote a person only if the article quotes them directly.
+- The health rules still apply: never "cures", "treats" or "prevents" in Intimova's voice, no health claims about products, and point people to a doctor or health facility. Stats that cover under-18s (e.g. "ages 15–24") may be quoted as reported, but the post speaks to adults.
+- Facts about Intimova (Paystack checkout, plain packaging, delivery, CAC registration) come only from the `state/site/` copies of intimova.ng, as for any post.
+- Record the story in `post.json`: `"news": { "headline": "…", "outlet": "…", "published": "YYYY-MM-DD", "url": "…" }`. Don't set `"library"` on a news post, so the day's library item rolls to a later week. If `safety.health_claim` is true, list the article link in `safety.health_sources`.
 
 ## Sunday run (18:00 WAT): apply Grade's comments
 
-Read the open week pull request's comments. Make the changes, re-render the posts you touched (`--only <folder> --force`), update PREVIEW.md, and push to the same branch. Then reply to each comment saying what changed.
+Read the open week pull request's comments. Make the changes, re-render the posts you touched (`--only <folder> --force`), update PREVIEW.md, and push to the same branch. Then reply to each comment saying what changed. If a comment asks for a different story on a news post, research a replacement under "News slots" above, or fall back to the day's library item if there's nothing good; keep the "News this week" section of the pull request description up to date.
 
 ## Engine notes
 
