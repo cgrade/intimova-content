@@ -29,7 +29,7 @@ Everything Intimova's social posts can draw on, planned about six months ahead, 
 
 ## Rules
 
-- Health facts come only from `sources.json`, in its wording, with the source on the slide.
+- Health facts come only from `sources.json`, in its wording, with the source on the slide. The one exception is the Tuesday and Thursday news posts, whose facts come only from the linked article (see "News slots" in `CLAUDE.md`). A news post has no `"library"` id, so that day's library item simply waits for a later week.
 - Carousels say only what their article says. Product posts say only what the live product page says; never copy explicit product wording.
 - Leave about 6 weeks between posts on the same topic across days (e.g. the lube myth on Monday and the lube carousel on Tuesday).
 - The same product appears at most once every 4 weeks.
