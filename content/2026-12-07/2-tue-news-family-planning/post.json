@@ -1,0 +1,78 @@
+{
+  "id": "2026-12-08-news-family-planning",
+  "format": "carousel",
+  "pillar": "Body and health facts",
+  "news": {
+    "headline": "Nigeria records 5.3 million new family planning acceptors in nine months – UNFPA",
+    "outlet": "Premium Times",
+    "published": "2026-12-04",
+    "url": "https://www.premiumtimesng.com/health/health-news/930061-nigeria-records-5-3-million-new-family-planning-acceptors-in-nine-months-unfpa.html"
+  },
+  "publish_at": "2026-12-08T19:30:00+01:00",
+  "platforms": [
+    "instagram",
+    "facebook",
+    "x",
+    "tiktok",
+    "telegram"
+  ],
+  "series_label": "IN THE NEWS · HEALTH",
+  "last_footer": "DISCREET DELIVERY · INTIMOVA.NG",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "IN THE NEWS",
+      "headline": "Still think family planning is *something to whisper about?*",
+      "lead": "The numbers say a lot of people are asking. Swipe."
+    },
+    {
+      "type": "fact",
+      "number": "5.3 million",
+      "statement": "new family planning acceptors in Nigeria between January and September 2026.",
+      "detail": "Announced by UNFPA at the 9th Nigeria Family Planning Conference in Abuja.",
+      "source": "Source: Premium Times, 4 Dec 2026, reporting UNFPA Nigeria."
+    },
+    {
+      "type": "text",
+      "kicker": "WHAT’S CHANGING",
+      "headline": "Once taboo. *Now discussed in mosques.*",
+      "body": "UNFPA’s Nigeria representative, Muriel Mafico, said a traditional ruler from Sokoto told her family planning is now openly discussed in mosques. She credited awareness campaigns, community mobilisation and traditional and religious leaders.",
+      "note": "Source: Premium Times, 4 Dec 2026, reporting UNFPA Nigeria."
+    },
+    {
+      "type": "fact",
+      "number": "15%",
+      "statement": "of married women used modern contraception in 2024, up from 12% in 2018. Nigeria’s target is at least 27% by 2030.",
+      "detail": "Barriers named: funding gaps, stock-outs and misconceptions.",
+      "source": "Source: Nigeria Demographic and Health Survey 2023–24, reported by Premium Times, 4 Dec 2026."
+    },
+    {
+      "type": "text",
+      "kicker": "ONE PRACTICAL STEP",
+      "headline": "Ask a professional, *not the group chat.*",
+      "body": "Have a question about your options? A doctor, a nurse or a health facility near you can talk it through privately, without judgement. It’s your body, and an ordinary question."
+    },
+    {
+      "type": "takeaway",
+      "kicker": "THE TAKEAWAY",
+      "headline": "Planning your life isn’t shameful. *It’s grown-up.*",
+      "lead": "Send this to someone who still whispers about it."
+    }
+  ],
+  "captions": {
+    "instagram": "Still think family planning is something to whisper about? 🤍\n\nNigeria recorded 5.3 million new family planning acceptors between January and September 2026, UNFPA announced on 3 Dec at the 9th Nigeria Family Planning Conference in Abuja.\n\nUNFPA’s Nigeria representative, Muriel Mafico, said a traditional ruler from Sokoto told her family planning, once taboo in some communities, is now openly discussed in mosques.\n\nModern contraceptive use among married women rose from 12% in 2018 to 15% in 2024 (Nigeria Demographic and Health Survey 2023–24). The target is at least 27% by 2030, and funding gaps, stock-outs and misconceptions still stand in the way.\n\nHave a question about your options? Ask a doctor, a nurse or a health facility, not the group chat. It’s an ordinary question about your own body.\n\nSource: Premium Times, 4 Dec 2026, reporting UNFPA Nigeria.\n\n#InTheNews #FamilyPlanning #ReproductiveHealth #NoShame #SexualWellness #Intimova",
+    "facebook": "Still think family planning is something to whisper about? 🤍\n\nNigeria recorded 5.3 million new family planning acceptors between January and September 2026, UNFPA announced at the 9th Nigeria Family Planning Conference in Abuja. Its Nigeria representative, Muriel Mafico, said a traditional ruler from Sokoto told her family planning is now openly discussed in mosques.\n\nModern contraceptive use among married women rose from 12% in 2018 to 15% in 2024 (NDHS 2023–24). The target is at least 27% by 2030.\n\nHave a question about your options? Ask a doctor, a nurse or a health facility. It’s an ordinary question about your own body.\n\nSource: Premium Times, 4 Dec 2026: https://www.premiumtimesng.com/health/health-news/930061-nigeria-records-5-3-million-new-family-planning-acceptors-in-nine-months-unfpa.html",
+    "x": "Nigeria recorded 5.3 million new family planning acceptors from January to September 2026, says UNFPA (Premium Times, 4 Dec).\n\nOnce taboo, now discussed openly. Got questions? Ask a doctor or nurse, not the group chat. 🤍",
+    "tiktok_title": "5.3 million new family planning acceptors in 9 months",
+    "tiktok": "5.3 million new family planning acceptors in Nigeria, Jan–Sep 2026 (UNFPA, via Premium Times, 4 Dec 2026). Questions? Ask a doctor or nurse. #InTheNews #FamilyPlanning #NoShame #Intimova"
+  },
+  "safety": {
+    "explicit": false,
+    "health_claim": true,
+    "health_sources": [
+      "https://www.premiumtimesng.com/health/health-news/930061-nigeria-records-5-3-million-new-family-planning-acceptors-in-nine-months-unfpa.html"
+    ],
+    "clear_faces": false
+  },
+  "ai_generated": false
+}
