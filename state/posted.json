@@ -840,5 +840,35 @@
       "url": "https://github.com/cgrade/intimova-content/issues/52",
       "at": "2026-12-06T18:32:17.109Z"
     }
+  },
+  "2026-12-07-myth-orgasm-gap": {
+    "instagram": {
+      "attempts": 1,
+      "last_try": "2026-12-07T18:31:26.054Z",
+      "done": true,
+      "at": "2026-12-07T18:32:06.055Z",
+      "id": "18192244093416207"
+    },
+    "facebook": {
+      "attempts": 1,
+      "last_try": "2026-12-07T18:32:06.056Z",
+      "done": true,
+      "at": "2026-12-07T18:32:16.555Z",
+      "id": "807405089406641_1506298581602057"
+    },
+    "telegram": {
+      "attempts": 1,
+      "last_try": "2026-12-07T18:32:16.556Z",
+      "done": true,
+      "at": "2026-12-07T18:32:18.001Z",
+      "id": "206"
+    },
+    "tiktok_manual": {
+      "attempts": 1,
+      "notified": true,
+      "issue": 56,
+      "url": "https://github.com/cgrade/intimova-content/issues/56",
+      "at": "2026-12-07T18:32:18.840Z"
+    }
   }
 }
