@@ -870,5 +870,35 @@
       "url": "https://github.com/cgrade/intimova-content/issues/56",
       "at": "2026-12-07T18:32:18.840Z"
     }
+  },
+  "2026-12-08-news-family-planning": {
+    "instagram": {
+      "attempts": 1,
+      "last_try": "2026-12-08T18:31:26.320Z",
+      "done": true,
+      "at": "2026-12-08T18:32:13.811Z",
+      "id": "18663268168047933"
+    },
+    "facebook": {
+      "attempts": 1,
+      "last_try": "2026-12-08T18:32:13.813Z",
+      "done": true,
+      "at": "2026-12-08T18:32:29.498Z",
+      "id": "807405089406641_1507402011491714"
+    },
+    "telegram": {
+      "attempts": 1,
+      "last_try": "2026-12-08T18:32:29.498Z",
+      "done": true,
+      "at": "2026-12-08T18:32:31.275Z",
+      "id": "211"
+    },
+    "tiktok_manual": {
+      "attempts": 1,
+      "notified": true,
+      "issue": 57,
+      "url": "https://github.com/cgrade/intimova-content/issues/57",
+      "at": "2026-12-08T18:32:32.101Z"
+    }
   }
 }
