@@ -900,5 +900,35 @@
       "url": "https://github.com/cgrade/intimova-content/issues/57",
       "at": "2026-12-08T18:32:32.101Z"
     }
+  },
+  "2026-12-09-temi-part1": {
+    "instagram": {
+      "attempts": 1,
+      "last_try": "2026-12-09T18:31:25.042Z",
+      "done": true,
+      "at": "2026-12-09T18:32:46.619Z",
+      "id": "18097717973495258"
+    },
+    "facebook": {
+      "attempts": 1,
+      "last_try": "2026-12-09T18:32:46.620Z",
+      "done": true,
+      "at": "2026-12-09T18:32:52.804Z",
+      "id": "3233109896884070"
+    },
+    "telegram": {
+      "attempts": 1,
+      "last_try": "2026-12-09T18:32:52.804Z",
+      "done": true,
+      "at": "2026-12-09T18:32:55.498Z",
+      "id": "217"
+    },
+    "tiktok_manual": {
+      "attempts": 1,
+      "notified": true,
+      "issue": 58,
+      "url": "https://github.com/cgrade/intimova-content/issues/58",
+      "at": "2026-12-09T18:32:56.254Z"
+    }
   }
 }
