@@ -990,5 +990,35 @@
       "url": "https://github.com/cgrade/intimova-content/issues/60",
       "at": "2026-12-11T18:31:39.017Z"
     }
+  },
+  "2026-12-12-tip-dry-no-shame": {
+    "instagram": {
+      "attempts": 1,
+      "last_try": "2026-12-12T18:31:20.704Z",
+      "done": true,
+      "at": "2026-12-12T18:31:51.315Z",
+      "id": "18123594067957533"
+    },
+    "facebook": {
+      "attempts": 1,
+      "last_try": "2026-12-12T18:31:51.316Z",
+      "done": true,
+      "at": "2026-12-12T18:32:08.030Z",
+      "id": "807405089406641_1511762434389005"
+    },
+    "telegram": {
+      "attempts": 1,
+      "last_try": "2026-12-12T18:32:08.031Z",
+      "done": true,
+      "at": "2026-12-12T18:32:09.418Z",
+      "id": "225"
+    },
+    "tiktok_manual": {
+      "attempts": 1,
+      "notified": true,
+      "issue": 62,
+      "url": "https://github.com/cgrade/intimova-content/issues/62",
+      "at": "2026-12-12T18:32:09.870Z"
+    }
   }
 }
