@@ -1020,5 +1020,35 @@
       "url": "https://github.com/cgrade/intimova-content/issues/62",
       "at": "2026-12-12T18:32:09.870Z"
     }
+  },
+  "2026-12-13-guide-rose-flutter": {
+    "instagram": {
+      "attempts": 1,
+      "last_try": "2026-12-13T18:31:24.915Z",
+      "done": true,
+      "at": "2026-12-13T18:31:56.056Z",
+      "id": "18137325034811569"
+    },
+    "facebook": {
+      "attempts": 1,
+      "last_try": "2026-12-13T18:31:56.056Z",
+      "done": true,
+      "at": "2026-12-13T18:32:11.678Z",
+      "id": "807405089406641_1512849250946990"
+    },
+    "telegram": {
+      "attempts": 1,
+      "last_try": "2026-12-13T18:32:11.678Z",
+      "done": true,
+      "at": "2026-12-13T18:32:12.828Z",
+      "id": "230"
+    },
+    "tiktok_manual": {
+      "attempts": 1,
+      "notified": true,
+      "issue": 63,
+      "url": "https://github.com/cgrade/intimova-content/issues/63",
+      "at": "2026-12-13T18:32:13.298Z"
+    }
   }
 }
