@@ -1,0 +1,76 @@
+{
+  "id": "2026-12-24-news-no-refund",
+  "format": "carousel",
+  "pillar": "Shop and trust",
+  "news": {
+    "headline": "‘No Refund, No Return Policy’: How Online Vendors Exploit Nigerian Consumers Despite the Law",
+    "outlet": "Leadership",
+    "published": "2026-12-11",
+    "url": "https://leadership.ng/no-refund-no-return-how-online-vendors-exploit-nigerian-consumers-despite-the-law/"
+  },
+  "publish_at": "2026-12-24T19:30:00+01:00",
+  "platforms": [
+    "instagram",
+    "facebook",
+    "x",
+    "tiktok",
+    "telegram"
+  ],
+  "series_label": "IN THE NEWS · SHOP SAFE",
+  "last_footer": "DISCREET DELIVERY · INTIMOVA.NG",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "IN THE NEWS",
+      "headline": "“No refund, no return.” *Is that even allowed?*",
+      "lead": "Before your last Christmas order, swipe."
+    },
+    {
+      "type": "fact",
+      "number": "23,000",
+      "statement": "complaints received by the FCCPC’s South-West zone, with more than 18,000 resolved. Fraudulent online shopping and refusal to refund defective products are among the major ones.",
+      "detail": "Figures given by FCCPC South-West Zonal Coordinator Dr Olubunmi Otti on 10 Nov 2026.",
+      "source": "Source: FCCPC figures, reported by Leadership, 11 Dec 2026."
+    },
+    {
+      "type": "text",
+      "kicker": "WHAT IT MEANS",
+      "headline": "A notice *doesn’t cancel your rights.*",
+      "body": "The FCCPC has said “No Refund, No Return” notices can’t override consumers’ rights under the law. Leadership also notes there’s no automatic right to return something just because you changed your mind.",
+      "note": "Source: Leadership, 11 Dec 2026, on the FCCPC and the FCCPA 2018."
+    },
+    {
+      "type": "text",
+      "kicker": "RED FLAGS AND HABITS",
+      "headline": "Keep the receipts. *All of them.*",
+      "body": "In Leadership’s report, one buyer’s vendor refused an exchange and blocked her. Keep your payment receipt, screenshots of the advert, the product description, your order confirmation and every message. The FCCPC’s online complaint platform lets you upload receipts and track your case.",
+      "note": "Source: Leadership, 11 Dec 2026."
+    },
+    {
+      "type": "text",
+      "kicker": "HOW INTIMOVA DOES IT",
+      "headline": "Our policy is *on every product page.*",
+      "body": "Every product page says what happens if your order is wrong or faulty (we cover the cost of sending it back and the replacement ships free) and what can’t come back once opened, for hygiene. You read it before you pay. And a real person answers on WhatsApp, before you order or after it arrives.",
+      "note": "From intimova.ng product pages."
+    },
+    {
+      "type": "takeaway",
+      "kicker": "THE TAKEAWAY",
+      "headline": "A good shop tells you the rules *before you pay.*",
+      "lead": "Send this to the friend still doing Christmas shopping online."
+    }
+  ],
+  "captions": {
+    "instagram": "“No refund, no return.” Is that even allowed? 🛍️\n\nLeadership reported on 11 Dec that online buyers in Nigeria keep losing money, getting substandard products or being denied refunds. The FCCPC’s South-West zone alone received about 23,000 complaints and resolved more than 18,000, with fraudulent online shopping and refusal to refund defective products among the major ones (figures from FCCPC zonal coordinator Dr Olubunmi Otti).\n\nThe FCCPC has said “No Refund, No Return” notices can’t override consumers’ rights under the law. There’s also no automatic right to return something just because you changed your mind.\n\nWhat to do: keep your payment receipt, screenshots of the advert, the product description, your order confirmation and every message. The FCCPC’s online complaint platform lets you upload receipts and track your case.\n\nHow we do it: every product page says what happens if your order is wrong or faulty (we cover the return and the replacement ships free) and what can’t come back once opened, for hygiene. You read the rules before you pay, and a real person answers on WhatsApp.\n\nSource: Leadership, 11 Dec 2026.\n\n#InTheNews #ShopSafe #ConsumerRights #OnlineShopping #Intimova",
+    "facebook": "“No refund, no return.” Is that even allowed? 🛍️\n\nLeadership reported on 11 Dec that online buyers in Nigeria keep losing money, getting substandard products or being denied refunds. The FCCPC’s South-West zone alone received about 23,000 complaints and resolved more than 18,000, with fraudulent online shopping among the major ones.\n\nThe FCCPC has said “No Refund, No Return” notices can’t override consumers’ rights under the law. There’s also no automatic right to return something just because you changed your mind.\n\nKeep your receipt, screenshots of the advert, your order confirmation and every message. The FCCPC’s online complaint platform lets you upload them and track your case.\n\nHow we do it: every product page says what happens if your order is wrong or faulty, and what can’t come back once opened, so you read the rules before you pay.\n\nSource: Leadership, 11 Dec 2026: https://leadership.ng/no-refund-no-return-how-online-vendors-exploit-nigerian-consumers-despite-the-law/",
+    "x": "“No refund, no return” notices can’t override your rights under the law, the FCCPC says (Leadership, 11 Dec).\n\nShopping online this Christmas? Keep the receipt, the screenshots and every message. 🛍️",
+    "tiktok_title": "“No refund, no return”: is that allowed?",
+    "tiktok": "The FCCPC says “No Refund, No Return” notices can’t override your rights (Leadership, 11 Dec 2026). Keep receipts, screenshots and messages when you shop online. #InTheNews #ShopSafe #ConsumerRights #Intimova"
+  },
+  "safety": {
+    "explicit": false,
+    "health_claim": false,
+    "clear_faces": false
+  },
+  "ai_generated": false
+}
