@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-25-quote-know-what-you-like",
+  "format": "carousel",
+  "pillar": "Permission",
+  "library": "q-know-what-you-like",
+  "publish_at": "2026-12-25T19:30:00+01:00",
+  "platforms": ["instagram", "facebook", "x", "tiktok", "telegram"],
+  "series_label": "PERMISSION",
+  "slides": [
+    {
+      "type": "quote",
+      "quote": "The right person will ask what you like. *Start by knowing.*",
+      "attribution": "— INTIMOVA"
+    }
+  ],
+  "captions": {
+    "instagram": "The right person will ask what you like. Start by knowing.\n\nWe spend so much time learning what everyone else wants: the right gift, the right dish, the right thing to say at the family table. Your own wants deserve that same curiosity. It’s not selfish. It’s how you get to say yes and mean it.\n\nMerry Christmas from all of us at Intimova. 🎄\n\nTag someone who needs to read this tonight.\n\n#Intimova #NoShame #SelfLove #PleasureIsSelfCare #SexualWellness",
+    "facebook": "The right person will ask what you like. Start by knowing.\n\nWe spend so much time learning what everyone else wants: the right gift, the right dish, the right thing to say at the family table. Your own wants deserve that same curiosity. It’s not selfish. It’s how you get to say yes and mean it.\n\nMerry Christmas from all of us at Intimova. 🎄\n\nTag someone who needs to read this tonight.",
+    "x": "The right person will ask what you like.\n\nStart by knowing. 🎄",
+    "tiktok_title": "Start by knowing what you like",
+    "tiktok": "The right person will ask what you like. Start by knowing. Merry Christmas from Intimova. 🎄 #Intimova #NoShame #SelfLove"
+  },
+  "safety": {
+    "explicit": false,
+    "health_claim": false,
+    "clear_faces": false
+  },
+  "ai_generated": false
+}

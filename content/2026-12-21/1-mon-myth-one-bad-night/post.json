@@ -1,0 +1,65 @@
+{
+  "id": "2026-12-21-myth-one-bad-night",
+  "format": "carousel",
+  "pillar": "Body and health facts",
+  "library": "one-bad-night",
+  "publish_at": "2026-12-21T19:30:00+01:00",
+  "platforms": [
+    "instagram",
+    "facebook",
+    "x",
+    "tiktok",
+    "telegram"
+  ],
+  "series_label": "MYTH VS FACT",
+  "last_footer": "DISCREET DELIVERY · INTIMOVA.NG",
+  "slides": [
+    {
+      "type": "myth",
+      "text": "“One night it doesn’t work means something is wrong with you.”",
+      "lead": "Guys, swipe. This one’s for you."
+    },
+    {
+      "type": "text",
+      "kicker": "THE FACT",
+      "headline": "Erection problems are *very common.*",
+      "body": "When they happen now and then, they’re usually caused by stress, tiredness or drinking too much alcohol. Long December, late nights, one more round of drinks? That’s not a verdict on you.",
+      "note": "Source: NHS, ‘Erection problems (erectile dysfunction)’. UK health service guidance."
+    },
+    {
+      "type": "text",
+      "kicker": "AND IF IT KEEPS HAPPENING",
+      "headline": "See a doctor. *It’s a check-up, not a confession.*",
+      "body": "If it keeps happening, it might be a sign of a health condition, such as high blood pressure or diabetes. That’s a reason to get checked, not a reason for shame.",
+      "note": "Source: NHS, ‘Erection problems (erectile dysfunction)’. UK health service guidance."
+    },
+    {
+      "type": "text",
+      "kicker": "YOU’RE NOT THE ONLY ONE",
+      "headline": "Nobody talks about it. *So many men go through it.*",
+      "body": "Most men laugh it off in public and worry about it alone. One off night doesn’t make you less of a man, or less of a partner. It makes you human."
+    },
+    {
+      "type": "takeaway",
+      "kicker": "THE TAKEAWAY",
+      "headline": "Now and then is normal. *Often is a reason to see a doctor, not to feel ashamed.*",
+      "lead": "Send this to the guy who needs to hear it."
+    }
+  ],
+  "captions": {
+    "instagram": "Myth: one night it doesn’t work means something is wrong with you.\n\nFact: erection problems are very common. When they happen now and then, they’re usually caused by stress, tiredness or drinking too much alcohol (NHS).\n\nLong December, late nights, one more round of drinks? That’s not a verdict on you.\n\nIf it keeps happening, see a doctor: the NHS says it might be a sign of a health condition, such as high blood pressure or diabetes. That’s a reason to get checked, not a reason for shame.\n\nOne off night doesn’t make you less of a man, or less of a partner. It makes you human.\n\nSend this to the guy who needs to hear it.\n\nSource: NHS, ‘Erection problems (erectile dysfunction)’ (UK health service guidance).\n\n#MythVsFact #MensHealth #NoShame #SexualWellness #Intimova",
+    "facebook": "Myth: one night it doesn’t work means something is wrong with you.\n\nFact: erection problems are very common. When they happen now and then, they’re usually caused by stress, tiredness or drinking too much alcohol (NHS).\n\nLong December, late nights, one more round of drinks? That’s not a verdict on you.\n\nIf it keeps happening, see a doctor: the NHS says it might be a sign of a health condition, such as high blood pressure or diabetes. That’s a reason to get checked, not a reason for shame.\n\nSend this to the guy who needs to hear it.\n\nSource: NHS, ‘Erection problems (erectile dysfunction)’: https://www.nhs.uk/conditions/erection-problems-erectile-dysfunction/",
+    "x": "Myth: one night it doesn’t work means something is wrong with you.\n\nNHS: erection problems are very common, and now and then they’re usually stress, tiredness or too much alcohol.\n\nOften? See a doctor. No shame either way.",
+    "tiktok_title": "Myth: one bad night means something’s wrong with you",
+    "tiktok": "Myth: one night it doesn’t work means something is wrong with you. NHS: very common, and now and then it’s usually stress, tiredness or alcohol. Keeps happening? See a doctor. #MythVsFact #MensHealth #NoShame #Intimova"
+  },
+  "safety": {
+    "explicit": false,
+    "health_claim": true,
+    "health_sources": [
+      "https://www.nhs.uk/conditions/erection-problems-erectile-dysfunction/"
+    ],
+    "clear_faces": false
+  },
+  "ai_generated": false
+}

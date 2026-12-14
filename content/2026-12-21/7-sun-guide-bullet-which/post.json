@@ -1,0 +1,67 @@
+{
+  "id": "2026-12-27-guide-bullet-which",
+  "format": "carousel",
+  "pillar": "Product guide",
+  "library": "bullet-rechargeable-vs-classic",
+  "product": {
+    "slug": "bullet-rechargeable",
+    "price": 15000
+  },
+  "publish_at": "2026-12-27T19:30:00+01:00",
+  "platforms": [
+    "instagram",
+    "facebook",
+    "x",
+    "tiktok",
+    "telegram"
+  ],
+  "series_label": "PRODUCT GUIDE",
+  "last_footer": "DISCREET DELIVERY · INTIMOVA.NG",
+  "slides": [
+    {
+      "type": "cover",
+      "headline": "Rechargeable or battery? *Which Bullet is yours.*",
+      "lead": "Two small, beginner-friendly first steps. Swipe."
+    },
+    {
+      "type": "product",
+      "slug": "bullet-rechargeable",
+      "name": "The Bullet — Rechargeable",
+      "headline": "The Rechargeable. *Very quiet, no batteries.*",
+      "price": 15000
+    },
+    {
+      "type": "text",
+      "kicker": "OR THE CLASSIC, IF…",
+      "headline": "You want the *most affordable first step.*",
+      "body": "One-touch on/off, one AA-type “tiger” battery, light and pocket-sized. Keep a spare battery, and take it out for storage to protect the motor.",
+      "note": "₦10,000 on intimova.ng (was ₦14,500)."
+    },
+    {
+      "type": "text",
+      "kicker": "EITHER WAY",
+      "headline": "Body-safe silicone tip, *ABS body.*",
+      "body": "Phthalate-free, as stated by the manufacturer. Wipe clean after use, and use water-based lubricant only. Both are beginner-friendly.",
+      "note": "Details from the product pages on intimova.ng."
+    },
+    {
+      "type": "takeaway",
+      "kicker": "DISCREET DELIVERY",
+      "headline": "Plain, unbranded packaging. *Always.*",
+      "lead": "Nationwide delivery from ₦6,000, quoted exactly at checkout. Wrong or faulty? Tell us within 2 days and we replace it free."
+    }
+  ],
+  "captions": {
+    "instagram": "Rechargeable or battery? Which Bullet is yours. 💜\n\nThe Bullet — Rechargeable (₦15,000): USB-rechargeable, no fiddly batteries. Very quiet, pocket-sized, multiple intensities and pinpoint vibration. Splash-proof, as stated by the manufacturer.\n\nThe Bullet — Classic (₦10,000): switch it on and it’s ready. One-touch, a single AA-type “tiger” battery, the most affordable first step. Keep a spare battery, and take it out for storage.\n\nEither way: a body-safe silicone tip and ABS body, phthalate-free as stated by the manufacturer. Wipe clean after use, water-based lubricant only. Both beginner-friendly.\n\nDelivered nationwide in plain, unbranded packaging. Link in bio.\n\n#Intimova #SexualWellness #PleasureIsSelfCare #SelfLove #Wellbeing",
+    "facebook": "Rechargeable or battery? Which Bullet is yours. 💜\n\nThe Bullet — Rechargeable (₦15,000): USB-rechargeable, very quiet, pocket-sized, multiple intensities. Splash-proof, as stated by the manufacturer.\n\nThe Bullet — Classic (₦10,000): switch it on and it’s ready. One-touch, a single AA-type “tiger” battery, the most affordable first step.\n\nEither way: a body-safe silicone tip and ABS body, phthalate-free as stated by the manufacturer. Water-based lubricant only.\n\nDelivered nationwide in plain, unbranded packaging: https://intimova.ng/product/bullet-rechargeable and https://intimova.ng/product/bullet-classic",
+    "x": "Rechargeable or battery?\n\nThe Bullet — Rechargeable: USB, very quiet, multiple intensities.\nThe Bullet — Classic: one button, one battery, the most affordable first step.\n\nBoth body-safe, both delivered in plain packaging. 💜",
+    "tiktok_title": "Rechargeable or battery: which Bullet is yours?",
+    "tiktok": "Rechargeable: USB, very quiet, multiple intensities. Classic: one button, one battery, most affordable. Both body-safe, plain packaging. 💜 #Intimova #SexualWellness #SelfLove"
+  },
+  "safety": {
+    "explicit": false,
+    "health_claim": false,
+    "clear_faces": false
+  },
+  "ai_generated": false
+}

@@ -1,0 +1,79 @@
+{
+  "id": "2026-12-22-news-self-injection",
+  "format": "carousel",
+  "pillar": "Body and health facts",
+  "news": {
+    "headline": "Nigeria records 1.4m self-injection visits in 2026",
+    "outlet": "Vanguard",
+    "published": "2026-12-09",
+    "url": "https://www.vanguardngr.com/2026/12/nigeria-records-1-4m-self-injection-visits-in-2026/"
+  },
+  "publish_at": "2026-12-22T19:30:00+01:00",
+  "platforms": [
+    "instagram",
+    "facebook",
+    "x",
+    "tiktok",
+    "telegram"
+  ],
+  "series_label": "IN THE NEWS · HEALTH",
+  "last_footer": "DISCREET DELIVERY · INTIMOVA.NG",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "IN THE NEWS",
+      "headline": "What if your health choices *didn’t need an audience?*",
+      "lead": "More Nigerian women are choosing privacy. Swipe."
+    },
+    {
+      "type": "fact",
+      "number": "1.4 million",
+      "statement": "visits for self-injectable contraception in Nigeria between January and October 2026.",
+      "detail": "Vanguard reports this as the highest reported uptake in the world.",
+      "source": "Source: DISC Global figures, reported by Vanguard, 9 Dec 2026."
+    },
+    {
+      "type": "fact",
+      "number": "29%",
+      "statement": "of all injectable contraceptive visits in Nigeria are now self-injection.",
+      "detail": "And 62% of DMPA-SC, a self-injectable contraceptive, is given by women themselves.",
+      "source": "Source: DISC Global figures, reported by Vanguard, 9 Dec 2026."
+    },
+    {
+      "type": "text",
+      "kicker": "WHAT IT MEANS",
+      "headline": "“We want them to be able to make *decisions on their own.*”",
+      "body": "That’s Dr Ahmad Ozi, Director of Family Health at the Federal Ministry of Health and Social Welfare, who also said: “We do not want women to be ridiculed.” At the same meeting, the District Head of Gagi said the privacy of self-injection could encourage more women to embrace family planning.",
+      "note": "Source: Vanguard, 9 Dec 2026."
+    },
+    {
+      "type": "text",
+      "kicker": "ONE PRACTICAL STEP",
+      "headline": "Curious? *Ask at a clinic, not the group chat.*",
+      "body": "A doctor, nurse or health facility can tell you whether it suits you, privately. Not every facility offers it yet: Vanguard reports only 55% of those offering injectables also offer self-injection, so ask.",
+      "note": "Source: DISC Global figures, reported by Vanguard, 9 Dec 2026."
+    },
+    {
+      "type": "takeaway",
+      "kicker": "THE TAKEAWAY",
+      "headline": "Your body, your decision. *Privacy isn’t shame.*",
+      "lead": "Send this to someone who’s tired of explaining herself."
+    }
+  ],
+  "captions": {
+    "instagram": "What if your health choices didn’t need an audience? 🤍\n\nNigeria recorded 1.4 million visits for self-injectable contraception between January and October 2026, which Vanguard reports as the highest reported uptake in the world. Self-injection now accounts for 29% of all injectable contraceptive visits in the country (DISC Global figures, reported by Vanguard, 9 Dec 2026).\n\n“We do not want women to be ridiculed. We want them to be able to make decisions on their own,” said Dr Ahmad Ozi, Director of Family Health at the Federal Ministry of Health and Social Welfare.\n\nCurious whether it suits you? Ask a doctor, nurse or health facility, privately. Not every facility offers it yet, so ask.\n\nYour body, your decision. Privacy isn’t shame.\n\nSource: Vanguard, 9 Dec 2026.\n\n#InTheNews #FamilyPlanning #ReproductiveHealth #NoShame #SexualWellness #Intimova",
+    "facebook": "What if your health choices didn’t need an audience? 🤍\n\nNigeria recorded 1.4 million visits for self-injectable contraception between January and October 2026, which Vanguard reports as the highest reported uptake in the world. Self-injection now accounts for 29% of all injectable contraceptive visits in the country (DISC Global figures).\n\n“We do not want women to be ridiculed. We want them to be able to make decisions on their own,” said Dr Ahmad Ozi, Director of Family Health at the Federal Ministry of Health and Social Welfare.\n\nCurious whether it suits you? Ask a doctor, nurse or health facility, privately. Not every facility offers it yet, so ask.\n\nSource: Vanguard, 9 Dec 2026: https://www.vanguardngr.com/2026/12/nigeria-records-1-4m-self-injection-visits-in-2026/",
+    "x": "1.4 million visits for self-injectable contraception in Nigeria, Jan–Oct 2026 (DISC Global, via Vanguard, 9 Dec).\n\n“We want them to be able to make decisions on their own.”\n\nCurious? Ask a doctor or nurse, privately. 🤍",
+    "tiktok_title": "1.4 million self-injection visits in Nigeria this year",
+    "tiktok": "1.4 million visits for self-injectable contraception in Nigeria, Jan–Oct 2026 (DISC Global, via Vanguard, 9 Dec 2026). Your body, your decision. Ask a doctor or nurse. #InTheNews #FamilyPlanning #NoShame #Intimova"
+  },
+  "safety": {
+    "explicit": false,
+    "health_claim": true,
+    "health_sources": [
+      "https://www.vanguardngr.com/2026/12/nigeria-records-1-4m-self-injection-visits-in-2026/"
+    ],
+    "clear_faces": false
+  },
+  "ai_generated": false
+}
