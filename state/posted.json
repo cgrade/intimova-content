@@ -1050,5 +1050,35 @@
       "url": "https://github.com/cgrade/intimova-content/issues/63",
       "at": "2026-12-13T18:32:13.298Z"
     }
+  },
+  "2026-12-15-news-hiv-testing": {
+    "instagram": {
+      "attempts": 1,
+      "last_try": "2026-12-15T18:31:21.682Z",
+      "done": true,
+      "at": "2026-12-15T18:32:04.301Z",
+      "id": "18003194729826863"
+    },
+    "facebook": {
+      "attempts": 1,
+      "last_try": "2026-12-15T18:32:04.302Z",
+      "done": true,
+      "at": "2026-12-15T18:32:21.465Z",
+      "id": "807405089406641_1514935037405078"
+    },
+    "telegram": {
+      "attempts": 1,
+      "last_try": "2026-12-15T18:32:21.465Z",
+      "done": true,
+      "at": "2026-12-15T18:32:23.696Z",
+      "id": "235"
+    },
+    "tiktok_manual": {
+      "attempts": 1,
+      "notified": true,
+      "issue": 66,
+      "url": "https://github.com/cgrade/intimova-content/issues/66",
+      "at": "2026-12-15T18:32:24.256Z"
+    }
   }
 }
