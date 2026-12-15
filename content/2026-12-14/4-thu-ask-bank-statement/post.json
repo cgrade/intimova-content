@@ -1,0 +1,63 @@
+{
+  "id": "2026-12-17-ask-bank-statement",
+  "format": "carousel",
+  "pillar": "Ask Intimova",
+  "library": "a-bank-statement",
+  "publish_at": "2026-12-17T19:30:00+01:00",
+  "platforms": [
+    "instagram",
+    "facebook",
+    "x",
+    "tiktok",
+    "telegram"
+  ],
+  "series_label": "ASK INTIMOVA",
+  "last_footer": "FULL ANSWER · LINK IN BIO",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "ASK INTIMOVA",
+      "headline": "“What will show up *on my bank statement?*”",
+      "lead": "The question people are too shy to ask. Swipe."
+    },
+    {
+      "type": "text",
+      "kicker": "THE SHORT ANSWER",
+      "headline": "Nothing that gives it away. *Payment stays neutral.*",
+      "body": "Privacy doesn’t stop at the box. Payment is kept neutral, and your details are never shared.",
+      "note": "From intimova.ng: Discreet sex toy delivery in Nigeria."
+    },
+    {
+      "type": "text",
+      "kicker": "ONE PRIVATE CHAT",
+      "headline": "From first question *to final handover.*",
+      "body": "Questions, payment and your delivery window can all happen in one confidential WhatsApp conversation."
+    },
+    {
+      "type": "text",
+      "kicker": "AND THE BOX?",
+      "headline": "Plain, unbranded packaging. *Name-only handover.*",
+      "body": "No product pictures, no store name, no description of what’s inside. It looks like any ordinary parcel.",
+      "note": "From intimova.ng: Discreet sex toy delivery in Nigeria."
+    },
+    {
+      "type": "takeaway",
+      "kicker": "THE TAKEAWAY",
+      "headline": "Your order is *yours alone.*",
+      "lead": "Send this to someone who’s wondered. Full answer: link in bio."
+    }
+  ],
+  "captions": {
+    "instagram": "“What will show up on my bank statement?” 🤫\n\nNothing that gives it away. At Intimova, payment is kept neutral and your details are never shared. Questions, payment and your delivery window can all happen in one confidential WhatsApp chat, from first question to final handover.\n\nAnd the box? Plain, unbranded packaging and a name-only handover. It looks like any ordinary parcel.\n\nFull answer: link in bio.\n\n#Intimova #AskIntimova #DiscreetDelivery #SexualWellness #NoShame",
+    "facebook": "“What will show up on my bank statement?” 🤫\n\nNothing that gives it away. At Intimova, payment is kept neutral and your details are never shared. Questions, payment and your delivery window can all happen in one confidential WhatsApp chat, from first question to final handover.\n\nAnd the box? Plain, unbranded packaging and a name-only handover. It looks like any ordinary parcel.\n\nThe full answer: https://intimova.ng/learn/sex-toys-nigeria/discreet-sex-toy-delivery-in-nigeria",
+    "x": "“What will show up on my bank statement?”\n\nNothing that gives it away: neutral payment, one private WhatsApp chat, and a plain, unbranded box. 🤫",
+    "tiktok_title": "What shows up on my bank statement?",
+    "tiktok": "Neutral payment, one private WhatsApp chat, plain unbranded box. Your order is yours alone. #Intimova #AskIntimova #DiscreetDelivery #NoShame"
+  },
+  "safety": {
+    "explicit": false,
+    "health_claim": false,
+    "clear_faces": false
+  },
+  "ai_generated": false
+}
