@@ -13,7 +13,7 @@ Merge this pull request to approve the week. Comment on anything you want change
 
 ## Tue 15 Dec, 19:30 · 2026-12-15-news-hiv-testing
 
-_Not rendered yet._
+<img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-14/public/2026-12-14/2-tue-news-hiv-testing/slide-1.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-14/public/2026-12-14/2-tue-news-hiv-testing/slide-2.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-14/public/2026-12-14/2-tue-news-hiv-testing/slide-3.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-14/public/2026-12-14/2-tue-news-hiv-testing/slide-4.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-14/public/2026-12-14/2-tue-news-hiv-testing/slide-5.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-14/public/2026-12-14/2-tue-news-hiv-testing/slide-6.jpg?raw=true" width="200">
 
 **Instagram**
 
@@ -45,7 +45,7 @@ Safety: explicit no ✅ · health claim yes, sourced ✅ · clear faces no ✅
 
 ## Wed 16 Dec, 19:30 · 2026-12-16-carousel-first-toy-checklist
 
-_Not rendered yet._
+<img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-14/public/2026-12-14/3-wed-carousel-first-toy-checklist/slide-1.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-14/public/2026-12-14/3-wed-carousel-first-toy-checklist/slide-2.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-14/public/2026-12-14/3-wed-carousel-first-toy-checklist/slide-3.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-14/public/2026-12-14/3-wed-carousel-first-toy-checklist/slide-4.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-14/public/2026-12-14/3-wed-carousel-first-toy-checklist/slide-5.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-14/public/2026-12-14/3-wed-carousel-first-toy-checklist/slide-6.jpg?raw=true" width="200">
 
 **Instagram**
 
@@ -80,7 +80,7 @@ From the library: `first-toy-checklist`
 
 ## Thu 17 Dec, 19:30 · 2026-12-17-ask-bank-statement
 
-_Not rendered yet._
+<img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-14/public/2026-12-14/4-thu-ask-bank-statement/slide-1.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-14/public/2026-12-14/4-thu-ask-bank-statement/slide-2.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-14/public/2026-12-14/4-thu-ask-bank-statement/slide-3.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-14/public/2026-12-14/4-thu-ask-bank-statement/slide-4.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-14/public/2026-12-14/4-thu-ask-bank-statement/slide-5.jpg?raw=true" width="200">
 
 **Instagram**
 
@@ -110,7 +110,7 @@ From the library: `a-bank-statement`
 
 ## Fri 18 Dec, 19:30 · 2026-12-18-quote-tired-not-done
 
-_Not rendered yet._
+<img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-14/public/2026-12-14/5-fri-quote-tired-not-done/slide-1.jpg?raw=true" width="200">
 
 **Instagram**
 
@@ -136,7 +136,7 @@ From the library: `q-tired-not-done`
 
 ## Sat 19 Dec, 19:30 · 2026-12-19-tip-stay-close-after
 
-_Not rendered yet._
+<img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-14/public/2026-12-14/6-sat-tip-stay-close-after/slide-1.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-14/public/2026-12-14/6-sat-tip-stay-close-after/slide-2.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-14/public/2026-12-14/6-sat-tip-stay-close-after/slide-3.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-14/public/2026-12-14/6-sat-tip-stay-close-after/slide-4.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-14/public/2026-12-14/6-sat-tip-stay-close-after/slide-5.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-14/public/2026-12-14/6-sat-tip-stay-close-after/slide-6.jpg?raw=true" width="200">
 
 **Instagram**
 
@@ -166,7 +166,7 @@ From the library: `t-stay-close-after`
 
 ## Sun 20 Dec, 19:30 · 2026-12-20-guide-wand-shoulders-first
 
-_Not rendered yet._
+<img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-14/public/2026-12-14/7-sun-guide-wand-shoulders-first/slide-1.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-14/public/2026-12-14/7-sun-guide-wand-shoulders-first/slide-2.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-14/public/2026-12-14/7-sun-guide-wand-shoulders-first/slide-3.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-14/public/2026-12-14/7-sun-guide-wand-shoulders-first/slide-4.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-14/public/2026-12-14/7-sun-guide-wand-shoulders-first/slide-5.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-14/public/2026-12-14/7-sun-guide-wand-shoulders-first/slide-6.jpg?raw=true" width="200">
 
 **Instagram**
 
