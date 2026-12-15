@@ -1,0 +1,73 @@
+{
+  "id": "2026-12-20-guide-wand-shoulders-first",
+  "format": "carousel",
+  "pillar": "Product guide",
+  "library": "wand-shoulders-first",
+  "product": {
+    "slug": "the-wand",
+    "price": 20000
+  },
+  "publish_at": "2026-12-20T19:30:00+01:00",
+  "platforms": [
+    "instagram",
+    "facebook",
+    "x",
+    "tiktok",
+    "telegram"
+  ],
+  "series_label": "PRODUCT GUIDE",
+  "last_footer": "DISCREET DELIVERY · INTIMOVA.NG",
+  "slides": [
+    {
+      "type": "cover",
+      "headline": "Long year? *Start with your shoulders.*",
+      "lead": "A guide to the Wand. Swipe."
+    },
+    {
+      "type": "product",
+      "slug": "the-wand",
+      "name": "The Wand — Full-Body Massager",
+      "headline": "Deep, rumbly power. *The reassuring classic.*",
+      "price": 20000
+    },
+    {
+      "type": "text",
+      "kicker": "A REAL MASSAGER",
+      "headline": "Lovely on *tired muscles.*",
+      "body": "A broad, cushioned head and deep, rumbly vibration: as at home easing a tense shoulder as anywhere else. Many people buy their first one for exactly that.",
+      "note": "From the product page on intimova.ng."
+    },
+    {
+      "type": "text",
+      "kicker": "FOR TWO",
+      "headline": "Shoulders, neck, back. *Take turns.*",
+      "body": "A massager you can share with a partner. Rechargeable, quieter than you’d expect, with a flexible neck and multiple speeds."
+    },
+    {
+      "type": "text",
+      "kicker": "WHAT IT’S MADE OF",
+      "headline": "Body-safe silicone head, *ABS body.*",
+      "body": "Phthalate-free, according to the manufacturer. Wipe the head with a toy-safe cleanser; water-based lubricant only.",
+      "note": "Details from the product page on intimova.ng."
+    },
+    {
+      "type": "takeaway",
+      "kicker": "DISCREET DELIVERY",
+      "headline": "Plain, unbranded packaging. *Always.*",
+      "lead": "₦20,000 (was ₦25,000). Nationwide delivery from ₦6,000. Faulty or wrong? Tell us within 2 days of delivery and we replace it free."
+    }
+  ],
+  "captions": {
+    "instagram": "Long year? Start with your shoulders. 🤍\n\nThe Wand has a broad, cushioned head and deep, rumbly vibration, as at home easing a tense shoulder as anywhere else. Shoulders, neck, back: take turns with your partner. Rechargeable, quieter than you’d expect, with a flexible neck and multiple speeds. Body-safe silicone head and ABS body, phthalate-free according to the manufacturer. Water-based lubricant only.\n\n₦20,000 (was ₦25,000) at intimova.ng. Delivered nationwide in plain, unbranded packaging. Link in bio.\n\n#Intimova #SelfCare #PleasureIsSelfCare #CouplesGifts #SexualWellness",
+    "facebook": "Long year? Start with your shoulders. 🤍\n\nThe Wand has a broad, cushioned head and deep, rumbly vibration, as at home easing a tense shoulder as anywhere else. Shoulders, neck, back: take turns with your partner. Rechargeable, quieter than you’d expect, with a flexible neck and multiple speeds. Body-safe silicone head and ABS body, phthalate-free according to the manufacturer. Water-based lubricant only.\n\n₦20,000 (was ₦25,000), delivered nationwide in plain, unbranded packaging.\n\nhttps://intimova.ng/product/the-wand",
+    "x": "Long year? Start with your shoulders.\n\nThe Wand: deep, rumbly, body-safe, and lovely on tired muscles. ₦20,000, delivered in plain packaging. 🤍",
+    "tiktok_title": "Long year? Start with your shoulders",
+    "tiktok": "The Wand: deep, rumbly, lovely on tired shoulders. Take turns. ₦20,000 at intimova.ng, plain packaging. #Intimova #SelfCare #PleasureIsSelfCare"
+  },
+  "safety": {
+    "explicit": false,
+    "health_claim": false,
+    "clear_faces": false
+  },
+  "ai_generated": false
+}

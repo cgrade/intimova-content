@@ -1,0 +1,35 @@
+{
+  "id": "2026-12-18-quote-tired-not-done",
+  "format": "carousel",
+  "pillar": "Permission",
+  "library": "q-tired-not-done",
+  "publish_at": "2026-12-18T19:30:00+01:00",
+  "platforms": [
+    "instagram",
+    "facebook",
+    "x",
+    "tiktok",
+    "telegram"
+  ],
+  "series_label": "PERMISSION",
+  "slides": [
+    {
+      "type": "quote",
+      "quote": "Being tired of surviving *isn't the same as being done with love.*",
+      "attribution": "— INTIMOVA"
+    }
+  ],
+  "captions": {
+    "instagram": "Being tired of surviving isn’t the same as being done with love.\n\nThe end of the year can leave you running on empty: the work, the bills, everyone’s needs before yours. Feeling worn out doesn’t mean your heart has closed. Rest is allowed. So is wanting more.\n\nTag someone who needs to read this tonight.\n\n#Intimova #NoShame #SelfLove #Rest #SexualWellness",
+    "facebook": "Being tired of surviving isn’t the same as being done with love.\n\nThe end of the year can leave you running on empty: the work, the bills, everyone’s needs before yours. Feeling worn out doesn’t mean your heart has closed. Rest is allowed. So is wanting more.\n\nTag someone who needs to read this tonight.",
+    "x": "Being tired of surviving isn’t the same as being done with love. 🤍",
+    "tiktok_title": "Tired isn’t the same as done",
+    "tiktok": "Being tired of surviving isn’t the same as being done with love. Rest is allowed. So is wanting more. #Intimova #SelfLove #NoShame"
+  },
+  "safety": {
+    "explicit": false,
+    "health_claim": false,
+    "clear_faces": false
+  },
+  "ai_generated": false
+}

@@ -1,0 +1,78 @@
+{
+  "id": "2026-12-15-news-hiv-testing",
+  "format": "carousel",
+  "pillar": "Body and health facts",
+  "news": {
+    "headline": "Nigeria: 'About 190,000 People Living With HIV in Benue'",
+    "outlet": "Daily Trust (via AllAfrica)",
+    "published": "2026-12-10",
+    "url": "https://allafrica.com/stories/202612110673.html"
+  },
+  "publish_at": "2026-12-15T19:30:00+01:00",
+  "platforms": [
+    "instagram",
+    "facebook",
+    "x",
+    "tiktok",
+    "telegram"
+  ],
+  "series_label": "IN THE NEWS · HEALTH",
+  "last_footer": "DISCREET DELIVERY · INTIMOVA.NG",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "IN THE NEWS",
+      "headline": "More HIV cases found. *Is that bad news?*",
+      "lead": "Not always. Swipe."
+    },
+    {
+      "type": "fact",
+      "number": "188,314",
+      "statement": "people living with HIV in Benue State, by 2025 national programme estimates. About 4,771 new infections were recorded there in 2025.",
+      "detail": "Benue remains among the states with a high HIV burden, its Commissioner for Health said.",
+      "source": "Source: Daily Trust, 10 Dec 2026, reporting Benue State’s Commissioner for Health."
+    },
+    {
+      "type": "text",
+      "kicker": "WHAT IT MEANS",
+      "headline": "More testing finds *more people.*",
+      "body": "Dr Paul Ogwuche, Benue’s Commissioner for Health, cautioned that rising reported numbers shouldn’t be read as rising new infections: wider testing may be finding people who were never diagnosed before.",
+      "note": "Source: Daily Trust, 10 Dec 2026, reporting Benue State’s Commissioner for Health."
+    },
+    {
+      "type": "text",
+      "kicker": "WHAT’S BEING DONE",
+      "headline": "Testing, treatment, *and a 2030 goal.*",
+      "body": "The state says it is strengthening its prevention, testing and treatment programmes with federal agencies and partners, aiming to end AIDS as a public health threat by 2030.",
+      "note": "Source: Daily Trust, 10 Dec 2026, reporting Benue State’s Commissioner for Health."
+    },
+    {
+      "type": "text",
+      "kicker": "ONE PRACTICAL STEP",
+      "headline": "Know your status. *It’s just information.*",
+      "body": "An HIV test is an ordinary part of looking after yourself, whether you’re single, dating or married. Ask at a health facility near you, privately and without shame."
+    },
+    {
+      "type": "takeaway",
+      "kicker": "THE TAKEAWAY",
+      "headline": "Getting tested isn’t a confession. *It’s self-care.*",
+      "lead": "Send this to someone who keeps putting it off."
+    }
+  ],
+  "captions": {
+    "instagram": "More HIV cases found. Is that bad news? Not always. 🤍\n\nBenue State has about 188,314 people living with HIV, by 2025 national programme estimates, and recorded an estimated 4,771 new infections in 2025, its Commissioner for Health, Dr Paul Ogwuche, told journalists in Makurdi.\n\nHe also cautioned that rising reported numbers shouldn’t be read as rising new infections: wider testing may be finding people who were never diagnosed before.\n\nKnowing your status is an ordinary part of looking after yourself, whether you’re single, dating or married. Ask at a health facility near you, privately and without shame.\n\nGetting tested isn’t a confession. It’s self-care.\n\nSource: Daily Trust, 10 Dec 2026.\n\n#InTheNews #KnowYourStatus #SexualHealth #NoShame #SexualWellness #Intimova",
+    "facebook": "More HIV cases found. Is that bad news? Not always. 🤍\n\nBenue State has about 188,314 people living with HIV, by 2025 national programme estimates, and recorded an estimated 4,771 new infections in 2025, its Commissioner for Health, Dr Paul Ogwuche, said. He cautioned that rising reported numbers shouldn’t be read as rising new infections: wider testing may be finding people who were never diagnosed before.\n\nKnowing your status is an ordinary part of looking after yourself. Ask at a health facility near you, privately and without shame.\n\nSource: Daily Trust, 10 Dec 2026: https://allafrica.com/stories/202612110673.html",
+    "x": "Benue has about 188,314 people living with HIV, its health commissioner says (Daily Trust, 10 Dec). More testing may be finding people never diagnosed before.\n\nKnowing your status is self-care, not a confession. 🤍",
+    "tiktok_title": "More HIV cases found. Is that bad news?",
+    "tiktok": "Benue’s health commissioner says rising HIV numbers may reflect more testing, not more infections (Daily Trust, 10 Dec 2026). Knowing your status is self-care. #InTheNews #KnowYourStatus #NoShame #Intimova"
+  },
+  "safety": {
+    "explicit": false,
+    "health_claim": true,
+    "health_sources": [
+      "https://allafrica.com/stories/202612110673.html"
+    ],
+    "clear_faces": false
+  },
+  "ai_generated": false
+}
