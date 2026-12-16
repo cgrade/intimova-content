@@ -1080,5 +1080,35 @@
       "url": "https://github.com/cgrade/intimova-content/issues/66",
       "at": "2026-12-15T18:32:24.256Z"
     }
+  },
+  "2026-12-16-carousel-first-toy-checklist": {
+    "instagram": {
+      "attempts": 1,
+      "last_try": "2026-12-16T18:31:22.439Z",
+      "done": true,
+      "at": "2026-12-16T18:32:10.993Z",
+      "id": "18035412794745584"
+    },
+    "facebook": {
+      "attempts": 1,
+      "last_try": "2026-12-16T18:32:10.994Z",
+      "done": true,
+      "at": "2026-12-16T18:32:29.570Z",
+      "id": "807405089406641_1515963453968903"
+    },
+    "telegram": {
+      "attempts": 1,
+      "last_try": "2026-12-16T18:32:29.571Z",
+      "done": true,
+      "at": "2026-12-16T18:32:31.070Z",
+      "id": "241"
+    },
+    "tiktok_manual": {
+      "attempts": 1,
+      "notified": true,
+      "issue": 67,
+      "url": "https://github.com/cgrade/intimova-content/issues/67",
+      "at": "2026-12-16T18:32:31.739Z"
+    }
   }
 }
