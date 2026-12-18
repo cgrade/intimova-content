@@ -1140,5 +1140,35 @@
       "url": "https://github.com/cgrade/intimova-content/issues/68",
       "at": "2026-12-17T18:32:20.507Z"
     }
+  },
+  "2026-12-18-quote-tired-not-done": {
+    "instagram": {
+      "attempts": 1,
+      "last_try": "2026-12-18T18:31:26.334Z",
+      "done": true,
+      "at": "2026-12-18T18:31:35.401Z",
+      "id": "18136057528694769"
+    },
+    "facebook": {
+      "attempts": 1,
+      "last_try": "2026-12-18T18:31:35.402Z",
+      "done": true,
+      "at": "2026-12-18T18:31:39.374Z",
+      "id": "807405089406641_1518068460425069"
+    },
+    "telegram": {
+      "attempts": 1,
+      "last_try": "2026-12-18T18:31:39.375Z",
+      "done": true,
+      "at": "2026-12-18T18:31:40.352Z",
+      "id": "252"
+    },
+    "tiktok_manual": {
+      "attempts": 1,
+      "notified": true,
+      "issue": 71,
+      "url": "https://github.com/cgrade/intimova-content/issues/71",
+      "at": "2026-12-18T18:31:41.008Z"
+    }
   }
 }
