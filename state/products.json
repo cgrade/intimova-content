@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-12T22:05:16.959Z",
+  "fetched_at": "2026-12-18T05:06:49.139Z",
   "products": {
     "rose-air-pulse": {
       "slug": "rose-air-pulse",
@@ -56,8 +56,8 @@
       "name": "Rechargeable Bullet Vibrator",
       "price": 15000,
       "currency": "NGN",
-      "inStock": true,
-      "availability": "InStock",
+      "inStock": false,
+      "availability": "LimitedAvailability",
       "url": "https://intimova.ng/product/bullet-rechargeable",
       "images": [
         "https://tzpxtkfosjdjnrejordi.supabase.co/storage/v1/object/public/intimova/uploads/mr6d2m6z-olbm6t.jpg",
