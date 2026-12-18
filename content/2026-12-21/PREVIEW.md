@@ -14,7 +14,7 @@ Merge this pull request to approve the week. Comment on anything you want change
 
 ## Mon 21 Dec, 19:30 · 2026-12-21-myth-one-bad-night
 
-<img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-21/public/2026-12-21/1-mon-myth-one-bad-night/slide-1.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-21/public/2026-12-21/1-mon-myth-one-bad-night/slide-2.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-21/public/2026-12-21/1-mon-myth-one-bad-night/slide-3.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-21/public/2026-12-21/1-mon-myth-one-bad-night/slide-4.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-21/public/2026-12-21/1-mon-myth-one-bad-night/slide-5.jpg?raw=true" width="200">
+<img src="https://github.com/cgrade/intimova-content/blob/fix/2026-12-24-refund-post/public/2026-12-21/1-mon-myth-one-bad-night/slide-1.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/fix/2026-12-24-refund-post/public/2026-12-21/1-mon-myth-one-bad-night/slide-2.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/fix/2026-12-24-refund-post/public/2026-12-21/1-mon-myth-one-bad-night/slide-3.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/fix/2026-12-24-refund-post/public/2026-12-21/1-mon-myth-one-bad-night/slide-4.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/fix/2026-12-24-refund-post/public/2026-12-21/1-mon-myth-one-bad-night/slide-5.jpg?raw=true" width="200">
 
 **Instagram**
 
@@ -52,7 +52,7 @@ From the library: `one-bad-night`
 
 ## Tue 22 Dec, 19:30 · 2026-12-22-news-self-injection
 
-<img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-21/public/2026-12-21/2-tue-news-self-injection/slide-1.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-21/public/2026-12-21/2-tue-news-self-injection/slide-2.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-21/public/2026-12-21/2-tue-news-self-injection/slide-3.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-21/public/2026-12-21/2-tue-news-self-injection/slide-4.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-21/public/2026-12-21/2-tue-news-self-injection/slide-5.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-21/public/2026-12-21/2-tue-news-self-injection/slide-6.jpg?raw=true" width="200">
+<img src="https://github.com/cgrade/intimova-content/blob/fix/2026-12-24-refund-post/public/2026-12-21/2-tue-news-self-injection/slide-1.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/fix/2026-12-24-refund-post/public/2026-12-21/2-tue-news-self-injection/slide-2.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/fix/2026-12-24-refund-post/public/2026-12-21/2-tue-news-self-injection/slide-3.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/fix/2026-12-24-refund-post/public/2026-12-21/2-tue-news-self-injection/slide-4.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/fix/2026-12-24-refund-post/public/2026-12-21/2-tue-news-self-injection/slide-5.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/fix/2026-12-24-refund-post/public/2026-12-21/2-tue-news-self-injection/slide-6.jpg?raw=true" width="200">
 
 **Instagram**
 
@@ -86,9 +86,9 @@ Safety: explicit no ✅ · health claim yes, sourced ✅ · clear faces no ✅
 
 ## Wed 23 Dec, 19:30 · 2026-12-23-temi-part2
 
-<img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-21/public/2026-12-21/3-wed-temi-part2/cover.jpg?raw=true" width="240">
+<img src="https://github.com/cgrade/intimova-content/blob/fix/2026-12-24-refund-post/public/2026-12-21/3-wed-temi-part2/cover.jpg?raw=true" width="240">
 
-[Watch the reel (174.47s)](https://github.com/cgrade/intimova-content/blob/week/2026-12-21/public/2026-12-21/3-wed-temi-part2/reel.mp4?raw=true)
+[Watch the reel (174.47s)](https://github.com/cgrade/intimova-content/blob/fix/2026-12-24-refund-post/public/2026-12-21/3-wed-temi-part2/reel.mp4?raw=true)
 
 **Instagram**
 
@@ -124,7 +124,7 @@ From the library: `temi-2`
 
 ## Thu 24 Dec, 19:30 · 2026-12-24-news-no-refund
 
-<img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-21/public/2026-12-21/4-thu-news-no-refund/slide-1.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-21/public/2026-12-21/4-thu-news-no-refund/slide-2.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-21/public/2026-12-21/4-thu-news-no-refund/slide-3.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-21/public/2026-12-21/4-thu-news-no-refund/slide-4.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-21/public/2026-12-21/4-thu-news-no-refund/slide-5.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-21/public/2026-12-21/4-thu-news-no-refund/slide-6.jpg?raw=true" width="200">
+<img src="https://github.com/cgrade/intimova-content/blob/fix/2026-12-24-refund-post/public/2026-12-21/4-thu-news-no-refund/slide-1.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/fix/2026-12-24-refund-post/public/2026-12-21/4-thu-news-no-refund/slide-2.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/fix/2026-12-24-refund-post/public/2026-12-21/4-thu-news-no-refund/slide-3.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/fix/2026-12-24-refund-post/public/2026-12-21/4-thu-news-no-refund/slide-4.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/fix/2026-12-24-refund-post/public/2026-12-21/4-thu-news-no-refund/slide-5.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/fix/2026-12-24-refund-post/public/2026-12-21/4-thu-news-no-refund/slide-6.jpg?raw=true" width="200">
 
 **Instagram**
 
@@ -136,7 +136,7 @@ From the library: `temi-2`
 > 
 > What to do: keep your payment receipt, screenshots of the advert, the product description, your order confirmation and every message. The FCCPC’s online complaint platform lets you upload receipts and track your case.
 > 
-> How we do it: every product page says what happens if your order is wrong or faulty (we cover the return and the replacement ships free) and what can’t come back once opened, for hygiene. You read the rules before you pay, and a real person answers on WhatsApp.
+> It gets harder when a vendor is anonymous or uses an unregistered business name, Leadership notes. So check who you’re paying. Intimova trades as Intimova Hub, registered with the CAC as BN-9723657: search the CAC register for “Intimova Hub”. And a real person answers on WhatsApp.
 > 
 > Source: Leadership, 11 Dec 2026.
 > 
@@ -156,7 +156,7 @@ Safety: explicit no ✅ · health claim none · clear faces no ✅
 
 ## Fri 25 Dec, 19:30 · 2026-12-25-quote-know-what-you-like
 
-<img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-21/public/2026-12-21/5-fri-quote-know-what-you-like/slide-1.jpg?raw=true" width="200">
+<img src="https://github.com/cgrade/intimova-content/blob/fix/2026-12-24-refund-post/public/2026-12-21/5-fri-quote-know-what-you-like/slide-1.jpg?raw=true" width="200">
 
 **Instagram**
 
@@ -186,7 +186,7 @@ From the library: `q-know-what-you-like`
 
 ## Sat 26 Dec, 19:30 · 2026-12-26-tip-slow-the-start
 
-<img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-21/public/2026-12-21/6-sat-tip-slow-the-start/slide-1.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-21/public/2026-12-21/6-sat-tip-slow-the-start/slide-2.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-21/public/2026-12-21/6-sat-tip-slow-the-start/slide-3.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-21/public/2026-12-21/6-sat-tip-slow-the-start/slide-4.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-21/public/2026-12-21/6-sat-tip-slow-the-start/slide-5.jpg?raw=true" width="200">
+<img src="https://github.com/cgrade/intimova-content/blob/fix/2026-12-24-refund-post/public/2026-12-21/6-sat-tip-slow-the-start/slide-1.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/fix/2026-12-24-refund-post/public/2026-12-21/6-sat-tip-slow-the-start/slide-2.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/fix/2026-12-24-refund-post/public/2026-12-21/6-sat-tip-slow-the-start/slide-3.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/fix/2026-12-24-refund-post/public/2026-12-21/6-sat-tip-slow-the-start/slide-4.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/fix/2026-12-24-refund-post/public/2026-12-21/6-sat-tip-slow-the-start/slide-5.jpg?raw=true" width="200">
 
 **Instagram**
 
@@ -220,7 +220,7 @@ From the library: `t-slow-the-start`
 
 ## Sun 27 Dec, 19:30 · 2026-12-27-guide-bullet-which
 
-<img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-21/public/2026-12-21/7-sun-guide-bullet-which/slide-1.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-21/public/2026-12-21/7-sun-guide-bullet-which/slide-2.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-21/public/2026-12-21/7-sun-guide-bullet-which/slide-3.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-21/public/2026-12-21/7-sun-guide-bullet-which/slide-4.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-21/public/2026-12-21/7-sun-guide-bullet-which/slide-5.jpg?raw=true" width="200">
+<img src="https://github.com/cgrade/intimova-content/blob/fix/2026-12-24-refund-post/public/2026-12-21/7-sun-guide-bullet-which/slide-1.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/fix/2026-12-24-refund-post/public/2026-12-21/7-sun-guide-bullet-which/slide-2.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/fix/2026-12-24-refund-post/public/2026-12-21/7-sun-guide-bullet-which/slide-3.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/fix/2026-12-24-refund-post/public/2026-12-21/7-sun-guide-bullet-which/slide-4.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/fix/2026-12-24-refund-post/public/2026-12-21/7-sun-guide-bullet-which/slide-5.jpg?raw=true" width="200">
 
 **Instagram**
 
@@ -264,13 +264,13 @@ How many more weeks each slot can run from `library/` before it needs new materi
 | Day | Slot | Weeks left | On hold for Grade | Next up |
 | --- | --- | --- | --- | --- |
 | Mon | Myth vs fact | 26 | 2 | `intercourse-is-enough` |
-| Tue | Education carousel | 21 | 4 | `rose-air-pulse-explained` |
+| Tue | Education carousel | 20 | 4 | `rose-air-pulse-explained` |
 | Wed | Story reel | 34 | 0 | `temi-3` |
-| Thu | Ask Intimova | 7 | 1 | `a-bank-statement` |
-| Fri | Quote | 8 | 0 | `q-tired-not-done` |
+| Thu | Ask Intimova | 6 | 1 | `a-finish-too-fast` |
+| Fri | Quote | 7 | 0 | `q-body-is-home` |
 | Sat | Tip | 14 | 0 | `t-ya-ask-her` |
-| Sun | Product | 14 | 2 | `wand-vs-bullet` |
+| Sun | Product | 6 | 2 | `bullet-classic-budget` |
 
-Out of stock, skipped: rose-duo, silk-water-based-glide
+Out of stock, skipped: rose-duo, bullet-rechargeable, silk-water-based-glide
 
-Stock from: snapshot of 2026-12-12T22:05:16.959Z.
+Stock from: snapshot of 2026-12-18T07:07:07.279Z.
