@@ -112,6 +112,16 @@ test('publisher holds a product post when the product is out of stock', async ()
   } finally { await mock.close(); }
 });
 
+test('publisher posts a product post when the product is in limited availability', async () => {
+  const root = publishRoot({ slug: 'bullet-rechargeable', price: 15000 });
+  const mock = await startMock({ publicDir: path.join(root, 'public'), products: { 'bullet-rechargeable': { price: 15000, availability: 'LimitedAvailability' } } });
+  try {
+    const r = await publish(publishCfg(root, mock), quiet);
+    assert.ok(!r.some(x => /^held/.test(x.note || '')), JSON.stringify(r));
+    assert.ok(r.some(x => x.platform === 'instagram' && x.ok));
+  } finally { await mock.close(); }
+});
+
 test('reads Instagram and Facebook results for recent posts and skips metrics Meta refuses', async () => {
   const root = makeRoot();
   fs.mkdirSync(path.join(root, 'state'), { recursive: true });
