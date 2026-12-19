@@ -1170,5 +1170,35 @@
       "url": "https://github.com/cgrade/intimova-content/issues/71",
       "at": "2026-12-18T18:31:41.008Z"
     }
+  },
+  "2026-12-19-tip-stay-close-after": {
+    "instagram": {
+      "attempts": 1,
+      "last_try": "2026-12-19T18:31:25.761Z",
+      "done": true,
+      "at": "2026-12-19T18:32:10.318Z",
+      "id": "18126094586064039"
+    },
+    "facebook": {
+      "attempts": 1,
+      "last_try": "2026-12-19T18:32:10.318Z",
+      "done": true,
+      "at": "2026-12-19T18:32:22.715Z",
+      "id": "807405089406641_1519089143656334"
+    },
+    "telegram": {
+      "attempts": 1,
+      "last_try": "2026-12-19T18:32:22.716Z",
+      "done": true,
+      "at": "2026-12-19T18:32:24.475Z",
+      "id": "253"
+    },
+    "tiktok_manual": {
+      "attempts": 1,
+      "notified": true,
+      "issue": 74,
+      "url": "https://github.com/cgrade/intimova-content/issues/74",
+      "at": "2026-12-19T18:32:25.066Z"
+    }
   }
 }
