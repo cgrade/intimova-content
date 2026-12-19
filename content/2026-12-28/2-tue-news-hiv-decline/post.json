@@ -1,0 +1,79 @@
+{
+  "id": "2026-12-29-news-hiv-decline",
+  "format": "carousel",
+  "pillar": "Body and health facts",
+  "news": {
+    "headline": "Nigeria records 20% decline in new HIV infections, 31% drop in related deaths",
+    "outlet": "Peoples Gazette",
+    "published": "2026-12-15",
+    "url": "https://gazettengr.com/nigeria-records-20-decline-in-new-hiv-infections-31-drop-in-related-deaths/"
+  },
+  "publish_at": "2026-12-29T19:30:00+01:00",
+  "platforms": [
+    "instagram",
+    "facebook",
+    "x",
+    "tiktok",
+    "telegram"
+  ],
+  "series_label": "IN THE NEWS · HEALTH",
+  "last_footer": "DISCREET DELIVERY · INTIMOVA.NG",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "IN THE NEWS",
+      "headline": "HIV in Nigeria is falling. *So why does testing still matter?*",
+      "lead": "Some good news to end the year. Swipe."
+    },
+    {
+      "type": "fact",
+      "number": "20%",
+      "statement": "fewer new HIV infections in Nigeria over the last four years, and 31% fewer HIV-related deaths.",
+      "detail": "Presented by Jonathan Madugu of the national HIV/AIDS programme at the National HIV, Viral Hepatitis and STI 2026 Summit in Abuja.",
+      "source": "Source: national HIV programme figures, reported by Peoples Gazette, 15 Dec 2026."
+    },
+    {
+      "type": "fact",
+      "number": "79%",
+      "statement": "of people living with HIV in Nigeria know their status.",
+      "detail": "98% of those diagnosed are receiving treatment, and 94% of those on treatment have reduced the virus in their blood (viral suppression).",
+      "source": "Source: Federal Ministry of Health and Social Welfare, reported by Peoples Gazette, 15 Dec 2026."
+    },
+    {
+      "type": "text",
+      "kicker": "WHAT IT MEANS",
+      "headline": "About one in five *don’t know yet.*",
+      "body": "Treatment is reaching almost everyone who is diagnosed. The gap is knowing. The ministry says funding, better services and communities taking part are what keep the progress going.",
+      "note": "Source: Peoples Gazette, 15 Dec 2026."
+    },
+    {
+      "type": "text",
+      "kicker": "ONE PRACTICAL STEP",
+      "headline": "Get tested. *Ask about your options.*",
+      "body": "The ministry says HIV prevention options are expanding beyond daily pills, to long-acting injectable medicines. A doctor or health facility can test you privately and tell you what suits you.",
+      "note": "Source: Peoples Gazette, 15 Dec 2026."
+    },
+    {
+      "type": "takeaway",
+      "kicker": "THE TAKEAWAY",
+      "headline": "New year, *known status.*",
+      "lead": "Send this to someone who’s been putting off a test."
+    }
+  ],
+  "captions": {
+    "instagram": "HIV in Nigeria is falling. So why does testing still matter? 🤍\n\nNigeria has recorded a 20% decline in new HIV infections and a 31% drop in HIV-related deaths over the last four years, according to figures presented at the National HIV, Viral Hepatitis and STI 2026 Summit in Abuja (Peoples Gazette, 15 Dec 2026).\n\nThe Federal Ministry of Health and Social Welfare says 79% of people living with HIV in Nigeria know their status, 98% of those diagnosed are receiving treatment, and 94% of those on treatment have achieved viral suppression.\n\nSo treatment is reaching almost everyone who is diagnosed. The gap is knowing: about one in five don’t know yet.\n\nThe ministry also says HIV prevention options are expanding beyond daily pills, to long-acting injectable medicines. A doctor or health facility can test you privately and tell you what suits you.\n\nNew year, known status.\n\nSource: Peoples Gazette, 15 Dec 2026.\n\n#InTheNews #HIVTesting #KnowYourStatus #SexualHealth #NoShame #Intimova",
+    "facebook": "HIV in Nigeria is falling. So why does testing still matter? 🤍\n\nNigeria has recorded a 20% decline in new HIV infections and a 31% drop in HIV-related deaths over the last four years, according to figures presented at the National HIV, Viral Hepatitis and STI 2026 Summit in Abuja.\n\nThe Federal Ministry of Health and Social Welfare says 79% of people living with HIV in Nigeria know their status, and 98% of those diagnosed are receiving treatment. The gap is knowing: about one in five don’t know yet.\n\nA doctor or health facility can test you privately and tell you which options suit you.\n\nSource: Peoples Gazette, 15 Dec 2026: https://gazettengr.com/nigeria-records-20-decline-in-new-hiv-infections-31-drop-in-related-deaths/",
+    "x": "Nigeria: 20% fewer new HIV infections and 31% fewer HIV-related deaths in four years (Peoples Gazette, 15 Dec).\n\n79% of people living with HIV know their status. The gap is knowing.\n\nNew year, known status. 🤍",
+    "tiktok_title": "HIV in Nigeria is falling. Here’s the gap.",
+    "tiktok": "20% fewer new HIV infections in Nigeria in four years (Peoples Gazette, 15 Dec 2026). 79% of people living with HIV know their status. Get tested privately at a health facility. #InTheNews #KnowYourStatus #SexualHealth #Intimova"
+  },
+  "safety": {
+    "explicit": false,
+    "health_claim": true,
+    "health_sources": [
+      "https://gazettengr.com/nigeria-records-20-decline-in-new-hiv-infections-31-drop-in-related-deaths/"
+    ],
+    "clear_faces": false
+  },
+  "ai_generated": false
+}

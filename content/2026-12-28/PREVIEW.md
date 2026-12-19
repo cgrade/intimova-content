@@ -5,9 +5,9 @@ Merge this pull request to approve the week. Comment on anything you want change
 | When (Lagos) | Post | Format | Platforms |
 | --- | --- | --- | --- |
 | Mon 28 Dec, 19:30 | 2026-12-28-myth-vaseline | carousel | instagram, facebook, x, tiktok, telegram |
-| Tue 29 Dec, 19:30 | 2026-12-29-carousel-bringing-up-toys | carousel | instagram, facebook, x, tiktok, telegram |
+| Tue 29 Dec, 19:30 | 2026-12-29-news-hiv-decline | carousel | instagram, facebook, x, tiktok, telegram |
 | Wed 30 Dec, 19:30 | 2026-12-30-temi-part3 | reel | instagram, facebook, x, tiktok, telegram |
-| Thu 31 Dec, 19:30 | 2026-12-31-ask-finish-too-fast | carousel | instagram, facebook, x, tiktok, telegram |
+| Thu 31 Dec, 19:30 | 2026-12-31-news-fake-delivery | carousel | instagram, facebook, x, tiktok, telegram |
 | Fri 1 Jan, 19:30 | 2027-01-01-quote-body-is-home | carousel | instagram, facebook, x, tiktok, telegram |
 | Sat 2 Jan, 19:30 | 2027-01-02-tip-private-not-hidden | carousel | instagram, facebook, x, tiktok, telegram |
 | Sun 3 Jan, 19:30 | 2027-01-03-guide-rose-duo | carousel | instagram, facebook, x, tiktok, telegram |
@@ -48,45 +48,41 @@ Safety: explicit no ✅ · health claim yes, sourced ✅ · clear faces no ✅
 
 From the library: `vaseline-is-fine`
 
-## Tue 29 Dec, 19:30 · 2026-12-29-carousel-bringing-up-toys
+## Tue 29 Dec, 19:30 · 2026-12-29-news-hiv-decline
 
-<img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-28/public/2026-12-28/2-tue-carousel-bringing-up-toys/slide-1.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-28/public/2026-12-28/2-tue-carousel-bringing-up-toys/slide-2.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-28/public/2026-12-28/2-tue-carousel-bringing-up-toys/slide-3.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-28/public/2026-12-28/2-tue-carousel-bringing-up-toys/slide-4.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-28/public/2026-12-28/2-tue-carousel-bringing-up-toys/slide-5.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-28/public/2026-12-28/2-tue-carousel-bringing-up-toys/slide-6.jpg?raw=true" width="200">
+<img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-28/public/2026-12-28/2-tue-news-hiv-decline/slide-1.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-28/public/2026-12-28/2-tue-news-hiv-decline/slide-2.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-28/public/2026-12-28/2-tue-news-hiv-decline/slide-3.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-28/public/2026-12-28/2-tue-news-hiv-decline/slide-4.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-28/public/2026-12-28/2-tue-news-hiv-decline/slide-5.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-28/public/2026-12-28/2-tue-news-hiv-decline/slide-6.jpg?raw=true" width="200">
 
 **Instagram**
 
-> The scary part isn’t the toy. It’s the conversation. 💬
+> HIV in Nigeria is falling. So why does testing still matter? 🤍
 > 
-> The worry underneath it is almost always the same: will they think they’re not enough? Name that out loud, and most of the sting goes.
+> Nigeria has recorded a 20% decline in new HIV infections and a 31% drop in HIV-related deaths over the last four years, according to figures presented at the National HIV, Viral Hepatitis and STI 2026 Summit in Abuja (Peoples Gazette, 15 Dec 2026).
 > 
-> Then the reframe: a toy is not a replacement. It’s an accessory to connection, a way to add sensation, playfulness and curiosity to something you already share. You’re on the same team.
+> The Federal Ministry of Health and Social Welfare says 79% of people living with HIV in Nigeria know their status, 98% of those diagnosed are receiving treatment, and 94% of those on treatment have achieved viral suppression.
 > 
-> Pick a calm, clothed moment: a walk, a quiet evening in, a long drive. Not in the middle of intimacy, where it can sound like a critique.
+> So treatment is reaching almost everyone who is diagnosed. The gap is knowing: about one in five don’t know yet.
 > 
-> Lead with “us”, not “you”. A line to borrow: “I love what we have. I’d love to add a little play to it.” Then listen more than you pitch. A pause isn’t a no.
+> The ministry also says HIV prevention options are expanding beyond daily pills, to long-acting injectable medicines. A doctor or health facility can test you privately and tell you what suits you.
 > 
-> You’re opening a door, not reviewing their performance.
+> New year, known status.
 > 
-> Full guide: link in bio.
+> Source: Peoples Gazette, 15 Dec 2026.
 > 
-> #IntimovaGuides #Couples #Communication #NoShame #SexualWellness #Intimova
+> #InTheNews #HIVTesting #KnowYourStatus #SexualHealth #NoShame #Intimova
 
 **X**
 
-> The scary part isn’t the toy. It’s the conversation.
+> Nigeria: 20% fewer new HIV infections and 31% fewer HIV-related deaths in four years (Peoples Gazette, 15 Dec).
 > 
-> Pick a calm, clothed moment. Lead with “us”, not “you”.
+> 79% of people living with HIV know their status. The gap is knowing.
 > 
-> “I love what we have. I’d love to add a little play to it.”
-> 
-> A pause isn’t a no. 💬
+> New year, known status. 🤍
 
-**TikTok** · How to bring up a toy with your partner
+**TikTok** · HIV in Nigeria is falling. Here’s the gap.
 
-> The scary part isn’t the toy, it’s the conversation. Calm moment, lead with “us”, and borrow this: “I love what we have. I’d love to add a little play to it.” 💬 #Couples #Communication #NoShame #Intimova
+> 20% fewer new HIV infections in Nigeria in four years (Peoples Gazette, 15 Dec 2026). 79% of people living with HIV know their status. Get tested privately at a health facility. #InTheNews #KnowYourStatus #SexualHealth #Intimova
 
-Safety: explicit no ✅ · health claim none · clear faces no ✅
-
-From the library: `bringing-up-toys`
+Safety: explicit no ✅ · health claim yes, sourced ✅ · clear faces no ✅
 
 ## Wed 30 Dec, 19:30 · 2026-12-30-temi-part3
 
@@ -128,41 +124,42 @@ Safety: explicit no ✅ · health claim none · clear faces no ✅
 
 From the library: `temi-3`
 
-## Thu 31 Dec, 19:30 · 2026-12-31-ask-finish-too-fast
+## Thu 31 Dec, 19:30 · 2026-12-31-news-fake-delivery
 
-<img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-28/public/2026-12-28/4-thu-ask-finish-too-fast/slide-1.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-28/public/2026-12-28/4-thu-ask-finish-too-fast/slide-2.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-28/public/2026-12-28/4-thu-ask-finish-too-fast/slide-3.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-28/public/2026-12-28/4-thu-ask-finish-too-fast/slide-4.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-28/public/2026-12-28/4-thu-ask-finish-too-fast/slide-5.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-28/public/2026-12-28/4-thu-ask-finish-too-fast/slide-6.jpg?raw=true" width="200">
+<img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-28/public/2026-12-28/4-thu-news-fake-delivery/slide-1.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-28/public/2026-12-28/4-thu-news-fake-delivery/slide-2.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-28/public/2026-12-28/4-thu-news-fake-delivery/slide-3.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-28/public/2026-12-28/4-thu-news-fake-delivery/slide-4.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-28/public/2026-12-28/4-thu-news-fake-delivery/slide-5.jpg?raw=true" width="200"> <img src="https://github.com/cgrade/intimova-content/blob/week/2026-12-28/public/2026-12-28/4-thu-news-fake-delivery/slide-6.jpg?raw=true" width="200">
 
 **Instagram**
 
-> “Why do I finish so fast?” The question people are too shy to ask. 🤍
+> A text says your parcel is stuck. Don’t pay it yet. 📦
 > 
-> Finishing sooner than you’d like is extremely common, especially when you’re anxious, over-excited or out of practice. Usually it’s nerves and pressure, not a flaw.
+> As Africa’s online shoppers rush through the festive season, fraudsters are using the rush to steal money and personal data, Connecting Africa reported on 18 Dec. Most of these scams can be avoided by slowing down and double-checking before you pay.
 > 
-> The scary numbers online? An international guideline (Althof et al., Sexual Medicine, 2014) says lifelong premature ejaculation, within about a minute every time, is unlikely to affect more than 4% of men.
+> Three tricks to spot:
+> • Fake delivery notices asking for a small “redelivery” fee for a parcel that doesn’t exist
+> • Fake customer service agents you find through an online search
+> • “Vendors” who want payment into a mobile money wallet or a personal bank account, not a registered business account
 > 
-> And it’s a skill you can build. Simple techniques like stop–start have been tested in randomised trials: two trials reported men lasting roughly 7–9 minutes longer than men on a waiting list, with no side effects reported (Cooper et al., Sexual Medicine, 2015).
+> What to do: open the store’s own website or app yourself, instead of following links in adverts, texts or WhatsApp messages. Look for real contact details and genuine reviews. Don’t let a countdown timer rush you. Never share your PIN, password or OTP.
 > 
-> If it’s new, persistent and genuinely distressing, or comes with other symptoms, see a doctor. The cause is often straightforward.
+> At Intimova, delivery is quoted exactly at checkout on intimova.ng, once we know your state. We trade as Intimova Hub, registered with the CAC as BN-9723657. Not sure about a message? Ask us on WhatsApp.
 > 
-> Less pressure, more practice. Full answer: link in bio.
+> Happy New Year’s Eve. Shop safe. 🎆
 > 
-> #AskIntimova #MensHealth #NoShame #SexualWellness #Intimova
+> Source: Connecting Africa, 18 Dec 2026.
+> 
+> #InTheNews #ShopSafe #OnlineShopping #ScamAlert #Intimova
 
 **X**
 
-> “Why do I finish so fast?”
+> Got a text asking for a small “redelivery” fee to release your parcel?
 > 
-> Usually nerves and pressure, not a flaw. Lifelong PE likely affects no more than 4% of men (Althof et al., 2014).
-> 
-> It’s a skill you can practise. New and distressing? See a doctor.
+> That’s one of the festive scams Connecting Africa flagged on 18 Dec. Go to the store’s own site yourself. Never share your OTP. 📦
 
-**TikTok** · “Why do I finish so fast?”
+**TikTok** · Your parcel isn’t stuck. It’s a scam.
 
-> Usually nerves and pressure, not a flaw. Lifelong PE is unlikely to affect more than 4% of men (Althof et al., 2014), and it’s a skill you can practise. Distressing? See a doctor. #AskIntimova #MensHealth #NoShame #Intimova
+> Fake redelivery fees, fake customer service agents, pay-into-my-personal-account vendors: festive scams flagged by Connecting Africa (18 Dec 2026). Go direct, take your time. #InTheNews #ShopSafe #ScamAlert #Intimova
 
-Safety: explicit no ✅ · health claim yes, sourced ✅ · clear faces no ✅
-
-From the library: `a-finish-too-fast`
+Safety: explicit no ✅ · health claim none · clear faces no ✅
 
 ## Fri 1 Jan, 19:30 · 2027-01-01-quote-body-is-home
 
@@ -277,9 +274,9 @@ How many more weeks each slot can run from `library/` before it needs new materi
 | Day | Slot | Weeks left | On hold for Grade | Next up |
 | --- | --- | --- | --- | --- |
 | Mon | Myth vs fact | 25 | 2 | `intercourse-is-enough` |
-| Tue | Education carousel | 19 | 4 | `rose-air-pulse-explained` |
+| Tue | Education carousel | 20 | 4 | `rose-air-pulse-explained` |
 | Wed | Story reel | 33 | 0 | `temi-4` |
-| Thu | Ask Intimova | 8 | 1 | `a-dry-not-attracted` |
+| Thu | Ask Intimova | 9 | 1 | `a-finish-too-fast` |
 | Fri | Quote | 6 | 0 | `q-small-moments` |
 | Sat | Tip | 13 | 0 | `t-ya-ask-her` |
 | Sun | Product | 16 | 2 | `price-ladder` |

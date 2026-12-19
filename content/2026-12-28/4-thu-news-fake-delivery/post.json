@@ -1,0 +1,76 @@
+{
+  "id": "2026-12-31-news-fake-delivery",
+  "format": "carousel",
+  "pillar": "Shop and trust",
+  "news": {
+    "headline": "How to shop smart and stay safe over the festive season",
+    "outlet": "Connecting Africa",
+    "published": "2026-12-18",
+    "url": "https://www.connectingafrica.com/ecommerce/how-to-shop-smart-and-stay-safe-over-the-festive-season"
+  },
+  "publish_at": "2026-12-31T19:30:00+01:00",
+  "platforms": [
+    "instagram",
+    "facebook",
+    "x",
+    "tiktok",
+    "telegram"
+  ],
+  "series_label": "IN THE NEWS · SHOP SAFE",
+  "last_footer": "DISCREET DELIVERY · INTIMOVA.NG",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "IN THE NEWS",
+      "headline": "A text says your parcel is stuck. *Don’t pay it yet.*",
+      "lead": "Three festive scams to know before New Year. Swipe."
+    },
+    {
+      "type": "text",
+      "kicker": "THE NEWS",
+      "headline": "Fraudsters are *busy this season too.*",
+      "body": "As Africa’s online shoppers rush through the festive season, fraudsters are using the rush to steal money and personal data, Connecting Africa reports. Most of these scams can be avoided by slowing down and double-checking a few details before you pay.",
+      "note": "Source: Connecting Africa, 18 Dec 2026."
+    },
+    {
+      "type": "text",
+      "kicker": "THE RED FLAGS",
+      "headline": "Three tricks *to spot.*",
+      "body": "Fake delivery notices asking for a small “redelivery” fee for a parcel that doesn’t exist. Fake customer service agents you find through an online search. And “vendors” who want payment into a mobile money wallet or a personal bank account, not a registered business account.",
+      "note": "Source: Connecting Africa, 18 Dec 2026."
+    },
+    {
+      "type": "text",
+      "kicker": "WHAT TO DO",
+      "headline": "Go direct. *Take your time.*",
+      "body": "Open the store’s own website or app yourself instead of following links in adverts, texts or WhatsApp messages. Look for real contact details and genuine reviews. Don’t let a countdown timer rush you, and never share your PIN, password or OTP.",
+      "note": "Source: Connecting Africa, 18 Dec 2026."
+    },
+    {
+      "type": "text",
+      "kicker": "HOW INTIMOVA DOES IT",
+      "headline": "Delivery is quoted *at checkout.*",
+      "body": "On intimova.ng, delivery starts from ₦6,000 and is quoted exactly at checkout, once we know your state. Intimova trades as Intimova Hub, registered with the CAC as BN-9723657. And you can message us on WhatsApp before you order or after it arrives: you’re talking to the people who run the store.",
+      "note": "Intimova details from intimova.ng."
+    },
+    {
+      "type": "takeaway",
+      "kicker": "THE TAKEAWAY",
+      "headline": "If a message rushes you, *slow down.*",
+      "lead": "Send this to the friend tracking a parcel right now."
+    }
+  ],
+  "captions": {
+    "instagram": "A text says your parcel is stuck. Don’t pay it yet. 📦\n\nAs Africa’s online shoppers rush through the festive season, fraudsters are using the rush to steal money and personal data, Connecting Africa reported on 18 Dec. Most of these scams can be avoided by slowing down and double-checking before you pay.\n\nThree tricks to spot:\n• Fake delivery notices asking for a small “redelivery” fee for a parcel that doesn’t exist\n• Fake customer service agents you find through an online search\n• “Vendors” who want payment into a mobile money wallet or a personal bank account, not a registered business account\n\nWhat to do: open the store’s own website or app yourself, instead of following links in adverts, texts or WhatsApp messages. Look for real contact details and genuine reviews. Don’t let a countdown timer rush you. Never share your PIN, password or OTP.\n\nAt Intimova, delivery is quoted exactly at checkout on intimova.ng, once we know your state. We trade as Intimova Hub, registered with the CAC as BN-9723657. Not sure about a message? Ask us on WhatsApp.\n\nHappy New Year’s Eve. Shop safe. 🎆\n\nSource: Connecting Africa, 18 Dec 2026.\n\n#InTheNews #ShopSafe #OnlineShopping #ScamAlert #Intimova",
+    "facebook": "A text says your parcel is stuck. Don’t pay it yet. 📦\n\nFraudsters are using the festive rush to steal money and personal data, Connecting Africa reported on 18 Dec. Three tricks to spot: fake delivery notices asking for a small “redelivery” fee, fake customer service agents found through online searches, and “vendors” who want payment into a personal account instead of a registered business account.\n\nOpen the store’s own website yourself instead of following links. Don’t let a countdown timer rush you. Never share your PIN, password or OTP.\n\nAt Intimova, delivery is quoted exactly at checkout on intimova.ng. We trade as Intimova Hub, registered with the CAC as BN-9723657.\n\nSource: Connecting Africa, 18 Dec 2026: https://www.connectingafrica.com/ecommerce/how-to-shop-smart-and-stay-safe-over-the-festive-season",
+    "x": "Got a text asking for a small “redelivery” fee to release your parcel?\n\nThat’s one of the festive scams Connecting Africa flagged on 18 Dec. Go to the store’s own site yourself. Never share your OTP. 📦",
+    "tiktok_title": "Your parcel isn’t stuck. It’s a scam.",
+    "tiktok": "Fake redelivery fees, fake customer service agents, pay-into-my-personal-account vendors: festive scams flagged by Connecting Africa (18 Dec 2026). Go direct, take your time. #InTheNews #ShopSafe #ScamAlert #Intimova"
+  },
+  "safety": {
+    "explicit": false,
+    "health_claim": false,
+    "clear_faces": false
+  },
+  "ai_generated": false
+}
