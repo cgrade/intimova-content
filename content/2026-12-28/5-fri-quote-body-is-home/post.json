@@ -1,0 +1,29 @@
+{
+  "id": "2027-01-01-quote-body-is-home",
+  "format": "carousel",
+  "pillar": "Permission",
+  "library": "q-body-is-home",
+  "publish_at": "2027-01-01T19:30:00+01:00",
+  "platforms": ["instagram", "facebook", "x", "tiktok", "telegram"],
+  "series_label": "PERMISSION",
+  "slides": [
+    {
+      "type": "quote",
+      "quote": "Your body isn’t a project to fix. *It’s home.*",
+      "attribution": "— INTIMOVA"
+    }
+  ],
+  "captions": {
+    "instagram": "Your body isn’t a project to fix. It’s home.\n\nToday everyone’s writing lists: lose this, change that, become someone new by March. Keep the goals that make you happy. Drop the ones that come from shame.\n\nThis year, try living in your body instead of fighting it. Rest in it. Enjoy it. Be curious about what feels good. You’re allowed.\n\nHappy New Year from all of us at Intimova. 🥂\n\nTag someone who needs this on their list.\n\n#Intimova #NoShame #SelfLove #HappyNewYear #PleasureIsSelfCare #SexualWellness",
+    "facebook": "Your body isn’t a project to fix. It’s home.\n\nToday everyone’s writing lists: lose this, change that, become someone new by March. Keep the goals that make you happy. Drop the ones that come from shame.\n\nThis year, try living in your body instead of fighting it. Rest in it. Enjoy it. Be curious about what feels good. You’re allowed.\n\nHappy New Year from all of us at Intimova. 🥂\n\nTag someone who needs this on their list.",
+    "x": "Your body isn’t a project to fix. It’s home.\n\nHappy New Year from Intimova. 🥂",
+    "tiktok_title": "Your body isn’t a project to fix",
+    "tiktok": "Your body isn’t a project to fix. It’s home. Happy New Year from Intimova. 🥂 #Intimova #NoShame #SelfLove #HappyNewYear"
+  },
+  "safety": {
+    "explicit": false,
+    "health_claim": false,
+    "clear_faces": false
+  },
+  "ai_generated": false
+}

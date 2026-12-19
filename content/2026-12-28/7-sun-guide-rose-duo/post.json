@@ -1,0 +1,61 @@
+{
+  "id": "2027-01-03-guide-rose-duo",
+  "format": "carousel",
+  "pillar": "Product guide",
+  "library": "rose-duo-guide",
+  "product": {
+    "slug": "rose-duo",
+    "price": 35000
+  },
+  "publish_at": "2027-01-03T19:30:00+01:00",
+  "platforms": ["instagram", "facebook", "x", "tiktok", "telegram"],
+  "series_label": "PRODUCT GUIDE",
+  "last_footer": "DISCREET DELIVERY · INTIMOVA.NG",
+  "slides": [
+    {
+      "type": "cover",
+      "headline": "Two sensations. *One choice.*",
+      "lead": "A guide to the Rose Duo. Swipe."
+    },
+    {
+      "type": "text",
+      "kicker": "WHAT IT IS",
+      "headline": "Air-pulse suction *and a gentle vibration.*",
+      "body": "For those who enjoy more than one sensation at once. Each one is controlled independently, with 10 modes, so you decide what happens and when.",
+      "note": "₦35,000 on intimova.ng (was ₦40,000)."
+    },
+    {
+      "type": "text",
+      "kicker": "WHO IT SUITS",
+      "headline": "No correct combination. *Only what feels good to you.*",
+      "body": "Blended sensations work well for some and not others. A little familiarity helps: start with the suction alone, add the vibration when it feels right, and use plenty of water-based lubricant.",
+      "note": "Details from the product page on intimova.ng."
+    },
+    {
+      "type": "text",
+      "kicker": "WHAT IT’S MADE OF",
+      "headline": "Body-safe silicone *and ABS.*",
+      "body": "Phthalate-free, IPX7 waterproof and USB-rechargeable, as stated by the manufacturer. Clean thoroughly before and after use; water-based lubricant only.",
+      "note": "Details from the product page on intimova.ng."
+    },
+    {
+      "type": "takeaway",
+      "kicker": "DISCREET DELIVERY",
+      "headline": "Plain, unbranded packaging. *Always.*",
+      "lead": "Nationwide delivery from ₦6,000, quoted exactly at checkout. Wrong or faulty? Tell us within 2 days and we replace it free."
+    }
+  ],
+  "captions": {
+    "instagram": "Two sensations. One choice. 🌹\n\nThe Rose Duo pairs air-pulse suction with a gentle, flexible vibration, each controlled independently, with 10 modes. It’s for those who enjoy more than one sensation at once.\n\nBlended sensations work well for some and not others. There’s no correct combination, only what feels good to you. Start with the suction alone, add the vibration when it feels right, and use plenty of water-based lubricant.\n\nBody-safe silicone and ABS, phthalate-free, IPX7 waterproof and USB-rechargeable, as stated by the manufacturer. Clean thoroughly before and after use; water-based lubricant only.\n\n₦35,000 at intimova.ng, down from ₦40,000. Only a few left. Delivered nationwide in plain, unbranded packaging. Link in bio.\n\n#Intimova #SexualWellness #PleasureIsSelfCare #SelfLove #BodySafe #NoShame",
+    "facebook": "Two sensations. One choice. 🌹\n\nThe Rose Duo pairs air-pulse suction with a gentle, flexible vibration, each controlled independently, with 10 modes. It’s for those who enjoy more than one sensation at once.\n\nThere’s no correct combination, only what feels good to you. Start with the suction alone, add the vibration when it feels right, and use plenty of water-based lubricant.\n\nBody-safe silicone and ABS, phthalate-free, IPX7 waterproof and USB-rechargeable, as stated by the manufacturer.\n\n₦35,000, down from ₦40,000, delivered nationwide in plain, unbranded packaging: https://intimova.ng/product/rose-duo",
+    "x": "Two sensations. One choice.\n\nThe Rose Duo: air-pulse suction and a gentle vibration, each controlled on its own. Body-safe silicone, rechargeable.\n\nPlain, unbranded delivery nationwide. 🌹",
+    "tiktok_title": "Two sensations, one choice",
+    "tiktok": "Air-pulse suction and a gentle vibration, each controlled on its own. Body-safe silicone, rechargeable. Plain delivery nationwide. #Intimova #SexualWellness #SelfLove #NoShame"
+  },
+  "safety": {
+    "explicit": false,
+    "health_claim": false,
+    "clear_faces": false
+  },
+  "ai_generated": false
+}
