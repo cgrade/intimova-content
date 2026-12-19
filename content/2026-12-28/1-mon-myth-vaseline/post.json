@@ -1,0 +1,57 @@
+{
+  "id": "2026-12-28-myth-vaseline",
+  "format": "carousel",
+  "pillar": "Body and health facts",
+  "library": "vaseline-is-fine",
+  "publish_at": "2026-12-28T19:30:00+01:00",
+  "platforms": ["instagram", "facebook", "x", "tiktok", "telegram"],
+  "series_label": "MYTH VS FACT",
+  "last_footer": "DISCREET DELIVERY · INTIMOVA.NG",
+  "slides": [
+    {
+      "type": "myth",
+      "text": "“Vaseline or baby oil works fine as lube with a condom.”",
+      "lead": "Before the New Year’s Eve plans, swipe."
+    },
+    {
+      "type": "text",
+      "kicker": "THE FACT",
+      "headline": "Oil and latex *don’t mix.*",
+      "body": "Oil-based lubricants, such as lotion or baby oil, can damage latex condoms and make them more likely to break.",
+      "note": "Source: NHS, ‘How do I use a condom?’. UK health service guidance."
+    },
+    {
+      "type": "text",
+      "kicker": "WHAT TO USE INSTEAD",
+      "headline": "Water-based *or silicone-based.*",
+      "body": "That’s the NHS’s advice: use a water-based or silicone-based lubricant instead. Whatever you reach for, check the label first. If it says oil, keep it away from a latex condom.",
+      "note": "Source: NHS, ‘How do I use a condom?’. UK health service guidance."
+    },
+    {
+      "type": "text",
+      "kicker": "NO SHAME IN IT",
+      "headline": "Needing lube is normal. *Guessing is the problem.*",
+      "body": "Most of us grabbed whatever was on the dressing table because nobody ever told us otherwise. Now you know. Buying the right thing isn’t embarrassing. It’s looking after yourself and the person you’re with."
+    },
+    {
+      "type": "takeaway",
+      "kicker": "THE TAKEAWAY",
+      "headline": "With a condom, *skip the oil.* Water-based or silicone-based only.",
+      "lead": "Send this to the friend with the big plans this week."
+    }
+  ],
+  "captions": {
+    "instagram": "Myth: Vaseline or baby oil works fine as lube with a condom.\n\nFact: oil-based lubricants, such as lotion or baby oil, can damage latex condoms and make them more likely to break. The NHS says to use a water-based or silicone-based lubricant instead.\n\nWhatever you reach for, check the label first. If it says oil, keep it away from a latex condom.\n\nMost of us grabbed whatever was on the dressing table because nobody ever told us otherwise. Now you know. Buying the right thing isn’t embarrassing. It’s looking after yourself and the person you’re with.\n\nSend this to the friend with the big plans this week. 😉\n\nSource: NHS, ‘How do I use a condom?’ (UK health service guidance).\n\n#MythVsFact #SaferSex #SexualHealth #NoShame #SexualWellness #Intimova",
+    "facebook": "Myth: Vaseline or baby oil works fine as lube with a condom.\n\nFact: oil-based lubricants, such as lotion or baby oil, can damage latex condoms and make them more likely to break. The NHS says to use a water-based or silicone-based lubricant instead.\n\nWhatever you reach for, check the label first. If it says oil, keep it away from a latex condom.\n\nBuying the right thing isn’t embarrassing. It’s looking after yourself and the person you’re with.\n\nSend this to the friend with the big plans this week. 😉\n\nSource: NHS, ‘How do I use a condom?’: https://www.nhs.uk/conditions/contraception/how-do-i-use-condom/",
+    "x": "Myth: Vaseline or baby oil is fine as lube with a condom.\n\nNHS: oil-based lubricants can damage latex condoms and make them more likely to break. Use water-based or silicone-based instead.\n\nCheck the label. No shame in it.",
+    "tiktok_title": "Myth: Vaseline is fine with a condom",
+    "tiktok": "Myth: Vaseline or baby oil is fine as lube with a condom. NHS: oil-based lubricants can damage latex condoms and make them more likely to break. Use water-based or silicone-based instead. #MythVsFact #SaferSex #NoShame #Intimova"
+  },
+  "safety": {
+    "explicit": false,
+    "health_claim": true,
+    "health_sources": ["https://www.nhs.uk/conditions/contraception/how-do-i-use-condom/"],
+    "clear_faces": false
+  },
+  "ai_generated": false
+}
