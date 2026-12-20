@@ -1,0 +1,177 @@
+{
+  "id": "2026-12-30-temi-part3",
+  "format": "reel",
+  "pillar": "Intimova Stories",
+  "series": "Temi, part 3",
+  "library": "temi-3",
+  "publish_at": "2026-12-30T19:30:00+01:00",
+  "platforms": ["instagram", "facebook", "x", "tiktok", "telegram"],
+  "story": {
+    "label": "INTIMOVA STORIES · TEMI",
+    "max_seconds": 179.5,
+    "end_seconds": 3,
+    "cover_at": 3,
+    "scenes": [
+      {
+        "lines": [
+          { "style": "hook", "text": "The first night, she didn’t *use* it." },
+          { "style": "sub", "text": "She just held it." }
+        ]
+      },
+      {
+        "lines": [
+          { "text": "It sat in her palm, smaller than she’d imagined. Smooth. Cool. Silent, until her thumb found the button." },
+          { "text": "One soft hum, and she dropped it on the bed like it had bitten her." },
+          { "text": "Then she laughed. Alone, after midnight, one hand over her mouth so Aunty wouldn’t hear." }
+        ]
+      },
+      {
+        "lines": [
+          { "text": "That laugh let the air out of the fear." },
+          { "text": "*Who exactly am I hiding from?* she thought. *My room. My body. My night.*" }
+        ]
+      },
+      {
+        "cue": "pulse",
+        "lines": [
+          { "text": "She switched off the big light and kept only the bedside lamp, the one with the crooked shade." },
+          { "text": "Phone face down. Door locked. Checked twice." },
+          { "text": "And for the first time in twenty-six years, she gave herself *time.*" }
+        ]
+      },
+      {
+        "cue": "heat",
+        "lines": [
+          { "text": "She didn’t rush. There was nobody to rush for." },
+          { "text": "Nobody waiting to be told it was good. Nobody watching her face for the right expression." },
+          { "style": "big", "slow": true, "text": "*Just one question. What do I like?*" }
+        ]
+      },
+      {
+        "lines": [
+          { "text": "The answer didn’t come all at once. It came the way Lagos rain comes: a few drops, a pause, then everything." }
+        ]
+      },
+      {
+        "lines": [
+          { "text": "She learned that slow was better than fast." },
+          { "text": "That she liked to wait, and that the waiting was half of it." },
+          { "text": "That her breath changed before anything else did, and she could follow it like a path in the dark." }
+        ]
+      },
+      {
+        "lines": [
+          { "text": "Once, she caught herself whispering *sorry* to no one. Pure habit." },
+          { "text": "She heard how ridiculous it sounded in the empty room." },
+          { "style": "punch", "text": "*Sorry for what? For feeling good?*" }
+        ]
+      },
+      {
+        "lines": [
+          { "text": "So she stopped apologising." },
+          { "text": "She let herself want, without explaining it, without earning it." },
+          { "text": "Warmth rose through her, slow and total, like heat off a road at noon, until she forgot to be careful." }
+        ]
+      },
+      {
+        "lines": [
+          { "text": "Afterwards she lay very still, one hand over her own heartbeat." },
+          { "text": "She didn’t feel dirty. She didn’t feel guilty." },
+          { "style": "punch", "slow": true, "text": "*She felt like she’d finally met someone. Herself.*" }
+        ]
+      },
+      {
+        "lines": [
+          { "text": "She put it back in its box, and the box in her drawer, under her folded scarves." },
+          { "text": "Then she slept like she hadn’t slept in months." }
+        ]
+      },
+      {
+        "lines": [
+          { "text": "Seun came on Saturday afternoon. Aunty was at an engagement in Surulere. *Back by nine,* she’d said. Twice." },
+          { "text": "He brought suya and a cold Chapman, and kissed her at the door like he’d been counting the days." }
+        ]
+      },
+      {
+        "lines": [
+          { "text": "They ate on the parlour floor, knees touching. He told a story about a studio session gone wrong." },
+          { "text": "She didn’t hear a word. She was watching his hands." }
+        ]
+      },
+      {
+        "lines": [
+          { "text": "Later, in her room, he reached for her the way he always did. Quick. Hopeful. A little hurried." },
+          { "text": "And the old Temi rose in her throat, ready to say what she always said. *Yes. That’s good. Yes.*" }
+        ]
+      },
+      {
+        "lines": [
+          { "text": "Instead, she put her hand flat on his chest." },
+          { "style": "big", "slow": true, "cue": "turn", "text": "*“Wait. Slower. Let me show you.”*" },
+          { "text": "Her voice shook. She said it anyway." }
+        ]
+      },
+      {
+        "lines": [
+          { "text": "Seun went still. For one terrible second, she thought she’d ruined everything." },
+          { "text": "Then he smiled, slow and surprised, like she’d handed him a key." },
+          { "text": "*“Show me,”* he said softly." }
+        ]
+      },
+      {
+        "lines": [
+          { "text": "So she did. Not with a speech. With small words. *There. Like that. Not yet.*" },
+          { "text": "Every word was a door she’d kept locked for years, and he walked through each one carefully, like a guest who knew to take off his shoes." }
+        ]
+      },
+      {
+        "cue": "peak",
+        "lines": [
+          { "text": "He listened. He actually listened." },
+          { "text": "He slowed down until the whole room slowed with him: the generator, the traffic, Aunty’s suitcase of opinions, all gone." },
+          { "style": "punch", "slow": true, "text": "*She wasn’t performing. For once, she was here.*" },
+          { "style": "sub", "slow": true, "text": "The lamp clicked off. The rest is theirs." }
+        ]
+      },
+      {
+        "lines": [
+          { "text": "He left at eight, with a kiss at the gate. A text arrived before he reached the junction." },
+          { "text": "*“Thank you for telling me.”*" },
+          { "text": "She read it with a grin she couldn’t hide, and slept again like a stone." }
+        ]
+      },
+      {
+        "lines": [
+          { "text": "Sunday morning. Church bells from the next street." },
+          { "text": "She opened her drawer for a headscarf, humming." },
+          { "text": "The scarves were there. Folded. Neat." }
+        ]
+      },
+      {
+        "lines": [
+          { "style": "punch", "slow": true, "cue": "lights", "text": "*Too neat.*" },
+          { "style": "big", "slow": true, "cue": "dread", "text": "*The box was gone.*" },
+          { "style": "sub", "text": "And down the corridor, Aunty Bolanle was singing." }
+        ]
+      }
+    ],
+    "end": {
+      "kicker": "TEMI · PART 4",
+      "line": "The finale. Next week. Follow so you don’t miss it.",
+      "url": "INTIMOVA.NG"
+    }
+  },
+  "captions": {
+    "instagram": "“Wait. Slower. Let me show you.” 🕯️\n\nIntimova Stories · Temi, Part 3: Learning. Alone, unhurried, with nobody to perform for, Temi finally asked herself what she likes. Then she caught herself whispering “sorry”, and stopped.\n\nSo when Seun reached for her, she said it out loud for the first time. And he listened.\n\nThen Sunday morning came, and the box was gone from her drawer. 👀\n\nThe finale drops next Wednesday. Follow so you don’t miss it.\n\nHave you ever apologised for wanting something? You’re not the only one. 👇\n\n#IntimovaStories #LoveStory #RomanceReads #NaijaRomance #NoShame #SelfLove #Intimova",
+    "facebook": "“Wait. Slower. Let me show you.” 🕯️\n\nIntimova Stories · Temi, Part 3: Learning. Alone, unhurried, with nobody to perform for, Temi finally asked herself what she likes. Then she caught herself whispering “sorry”, and stopped.\n\nSo when Seun reached for her, she said it out loud for the first time. And he listened.\n\nThen Sunday morning came, and the box was gone from her drawer. 👀\n\nThe finale drops next Wednesday. Follow so you don’t miss it.\n\nHave you ever apologised for wanting something? You’re not the only one. 👇",
+    "x": "She caught herself whispering “sorry” for feeling good. So she stopped.\n\nThen she told Seun: “Wait. Slower. Let me show you.” And he listened.\n\nSunday morning, the box was gone. 👀\n\nTemi · Part 3.",
+    "tiktok_title": "Learning. Temi · Part 3",
+    "tiktok": "She stopped apologising for wanting. Then she told him: “Wait. Slower. Let me show you.” And the next morning, the box was gone. 👀 Temi · Part 3. #IntimovaStories #BookTok #RomanceBooks #NaijaRomance #Intimova"
+  },
+  "safety": {
+    "explicit": false,
+    "health_claim": false,
+    "clear_faces": false
+  },
+  "ai_generated": false
+}

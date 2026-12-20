@@ -87,6 +87,65 @@
       "question": "Is it even legal to buy toys in Nigeria?",
       "article": "https://intimova.ng/learn/sex-toys-nigeria/is-it-legal-to-buy-sex-toys-in-nigeria",
       "angle": "The question asked in a lowered voice.",
-      "notes": "Hold: a legal statement. Grade approves it by name first, as with the Tuesday carousel is-it-legal." }
+      "notes": "Hold: a legal statement. Grade approves it by name first, as with the Tuesday carousel is-it-legal." },
+    {
+      "id": "a-lube-with-toy",
+      "status": "ready",
+      "audience": "all",
+      "question": "Can I use any lube with my toy?",
+      "article": "https://intimova.ng/learn/toys-body-safe/water-based-vs-silicone-lubricant",
+      "says": [
+        "Water-based is the safe, versatile default (and the only one to use with silicone toys).",
+        "Don’t use silicone lubricant on silicone toys. Over time it can degrade the surface.",
+        "Oil-based options are not compatible with latex condoms (they weaken the latex), and they can degrade some toy materials."
+      ],
+      "angle": "The quiet worry that you'll ruin a toy you saved up for. One rule: silicone toy, water-based lube. Silicone lube is for skin-to-skin; skip oil with latex.",
+      "notes": "Added 19 Dec 2026 from the state/site copy of the article (saved 18 Dec 2026). No product prices; the Silk glide is out of stock, so don't push it. Don't add health claims about lube.",
+      "space_from": [
+        "which-lube",
+        "lube-myths",
+        "vaseline-is-fine",
+        "all-lubes-are-the-same",
+        "lube-means-broken"
+      ]
+    },
+    {
+      "id": "a-how-know-safe",
+      "status": "ready",
+      "audience": "all",
+      "question": "How do I know a toy is actually safe to use?",
+      "article": "https://intimova.ng/learn/toys-body-safe/how-to-choose-a-body-safe-toy",
+      "says": [
+        "‘Body-safe’ means the toy is non-porous (it has no microscopic holes for bacteria to hide in) and free of harmful chemicals like phthalates.",
+        "Three materials are the gold standard: body-safe silicone, glass and stainless steel.",
+        "Walk away from strong chemical or ‘plastic’ smells, vague materials with no safety information, and a seller who can’t answer ‘what is this made of?’"
+      ],
+      "angle": "The fear of putting something unknown against your skin. Two-minute check: the material named, phthalate-free, cleaning guidance. If the listing is coy, treat that as your answer.",
+      "notes": "Added 19 Dec 2026 from the state/site copy of the article (saved 18 Dec 2026). Use the article's wording; don't turn 'most likely to cause irritation' into a medical claim.",
+      "space_from": [
+        "body-safe-checklist",
+        "body-safe-words",
+        "all-toys-are-safe",
+        "first-toy-checklist"
+      ]
+    },
+    {
+      "id": "a-real-seller",
+      "status": "ready",
+      "audience": "all",
+      "question": "How do I know an online seller is real before I pay?",
+      "article": "https://intimova.ng/learn/sex-toys-nigeria/where-to-buy-sex-toys-in-nigeria",
+      "says": [
+        "Look for clear materials, discreet delivery stated plainly, real support on a private channel like WhatsApp, and transparent pricing and payment.",
+        "Red flags: listings that won't say what a toy is made of, sellers who can't confirm how your order will be packaged or delivered, and pressure to pay in full up front with no clear support or returns stance."
+      ],
+      "angle": "Being scammed is the fear under the shame. Green flags and red flags, then how Intimova does it (CAC registration, WhatsApp, replacement policy, only as the state/site product pages word them).",
+      "notes": "Added 19 Dec 2026 from the state/site copy of the article (saved 18 Dec 2026). Intimova facts (CAC BN-9723657, 2-day replacement) only from state/site product pages. Space from Thursday news posts on scams/refunds.",
+      "space_from": [
+        "buying-privately",
+        "a-bank-statement",
+        "a-rider-knows"
+      ]
+    }
   ]
 }
