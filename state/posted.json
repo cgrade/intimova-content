@@ -1200,5 +1200,35 @@
       "url": "https://github.com/cgrade/intimova-content/issues/74",
       "at": "2026-12-19T18:32:25.066Z"
     }
+  },
+  "2026-12-20-guide-wand-shoulders-first": {
+    "instagram": {
+      "attempts": 1,
+      "last_try": "2026-12-20T18:31:29.201Z",
+      "done": true,
+      "at": "2026-12-20T18:32:20.948Z",
+      "id": "18178999276458408"
+    },
+    "facebook": {
+      "attempts": 1,
+      "last_try": "2026-12-20T18:32:20.949Z",
+      "done": true,
+      "at": "2026-12-20T18:32:37.716Z",
+      "id": "807405089406641_1520063920225523"
+    },
+    "telegram": {
+      "attempts": 1,
+      "last_try": "2026-12-20T18:32:37.717Z",
+      "done": true,
+      "at": "2026-12-20T18:32:39.401Z",
+      "id": "259"
+    },
+    "tiktok_manual": {
+      "attempts": 1,
+      "notified": true,
+      "issue": 75,
+      "url": "https://github.com/cgrade/intimova-content/issues/75",
+      "at": "2026-12-20T18:32:40.020Z"
+    }
   }
 }
