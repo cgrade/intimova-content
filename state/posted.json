@@ -1230,5 +1230,35 @@
       "url": "https://github.com/cgrade/intimova-content/issues/75",
       "at": "2026-12-20T18:32:40.020Z"
     }
+  },
+  "2026-12-21-myth-one-bad-night": {
+    "instagram": {
+      "attempts": 1,
+      "last_try": "2026-12-21T18:31:29.014Z",
+      "done": true,
+      "at": "2026-12-21T18:31:59.631Z",
+      "id": "17955942633056497"
+    },
+    "facebook": {
+      "attempts": 1,
+      "last_try": "2026-12-21T18:31:59.632Z",
+      "done": true,
+      "at": "2026-12-21T18:32:09.656Z",
+      "id": "807405089406641_1521058013459447"
+    },
+    "telegram": {
+      "attempts": 1,
+      "last_try": "2026-12-21T18:32:09.657Z",
+      "done": true,
+      "at": "2026-12-21T18:32:10.938Z",
+      "id": "265"
+    },
+    "tiktok_manual": {
+      "attempts": 1,
+      "notified": true,
+      "issue": 76,
+      "url": "https://github.com/cgrade/intimova-content/issues/76",
+      "at": "2026-12-21T18:32:11.497Z"
+    }
   }
 }
