@@ -1,0 +1,35 @@
+{
+  "id": "2027-01-08-quote-small-moments",
+  "format": "carousel",
+  "pillar": "Permission",
+  "library": "q-small-moments",
+  "publish_at": "2027-01-08T19:30:00+01:00",
+  "platforms": [
+    "instagram",
+    "facebook",
+    "x",
+    "tiktok",
+    "telegram"
+  ],
+  "series_label": "PERMISSION",
+  "slides": [
+    {
+      "type": "quote",
+      "quote": "Closeness is built in small moments, *not big gestures.*",
+      "attribution": "— INTIMOVA"
+    }
+  ],
+  "captions": {
+    "instagram": "Closeness is built in small moments, not big gestures.\n\nThe hand on your back in a crowded room. The text that says “home yet?”. The cup of tea you didn’t ask for. Nobody posts those, but that’s where it lives.\n\nNo grand plan needed this weekend. Just notice one small thing, and do one back.\n\nTag the person who does the small things. 🤍\n\n#Intimova #Closeness #Relationships #LoveNotes #NoShame #SexualWellness",
+    "facebook": "Closeness is built in small moments, not big gestures.\n\nThe hand on your back in a crowded room. The text that says “home yet?”. The cup of tea you didn’t ask for. Nobody posts those, but that’s where it lives.\n\nNo grand plan needed this weekend. Just notice one small thing, and do one back.\n\nTag the person who does the small things. 🤍",
+    "x": "Closeness is built in small moments, not big gestures. 🤍",
+    "tiktok_title": "Closeness is built in small moments",
+    "tiktok": "Closeness is built in small moments, not big gestures. Tag the person who does the small things. 🤍 #Intimova #Closeness #Relationships"
+  },
+  "safety": {
+    "explicit": false,
+    "health_claim": false,
+    "clear_faces": false
+  },
+  "ai_generated": false
+}

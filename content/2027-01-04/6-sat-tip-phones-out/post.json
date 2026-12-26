@@ -1,0 +1,61 @@
+{
+  "id": "2027-01-09-tip-phones-out",
+  "format": "carousel",
+  "pillar": "Tips",
+  "library": "t-phones-out",
+  "publish_at": "2027-01-09T19:30:00+01:00",
+  "platforms": [
+    "instagram",
+    "facebook",
+    "x",
+    "tiktok",
+    "telegram"
+  ],
+  "series_label": "INTIMOVA TIPS",
+  "last_footer": "DISCREET DELIVERY · INTIMOVA.NG",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "TIP · COUPLES",
+      "headline": "One night a week. *No phones.*",
+      "lead": "The easiest date you’ll ever plan. Swipe."
+    },
+    {
+      "type": "text",
+      "kicker": "SOUND FAMILIAR?",
+      "headline": "Same bed. *Two screens.*",
+      "body": "You’re lying next to each other, both scrolling, both a little lonely. Nobody did anything wrong. The phone just got there first."
+    },
+    {
+      "type": "text",
+      "kicker": "THE TIP",
+      "headline": "Pick a night. *Phones in another room.*",
+      "body": "Not on silent. Not face down. In another room. Choose the night together, so it’s a plan you both own, not a rule one of you sets."
+    },
+    {
+      "type": "text",
+      "kicker": "NO PRESSURE",
+      "headline": "Some weeks you’ll only talk. *That counts.*",
+      "body": "It’s not a scheduled performance. Some nights it’s gist and laughter, some nights it’s more. The point is that you’re actually there."
+    },
+    {
+      "type": "takeaway",
+      "kicker": "THE TAKEAWAY",
+      "headline": "Give each other *your full attention.* It’s rarer than you think.",
+      "lead": "Send this to your person. Then put the phone down."
+    }
+  ],
+  "captions": {
+    "instagram": "One night a week. No phones. 📵\n\nSame bed, two screens, both a little lonely. Nobody did anything wrong. The phone just got there first.\n\nThe tip: pick one night a week together, and put the phones in another room. Not on silent. Not face down. Another room.\n\nNo pressure on what happens next. Some weeks you’ll only talk, and that counts. Some weeks it’s more. The point is that you’re actually there.\n\nSend this to your person. Then put the phone down. 🤍\n\n#IntimovaTips #Couples #Relationships #Closeness #DateNight #Intimova",
+    "facebook": "One night a week. No phones. 📵\n\nSame bed, two screens, both a little lonely. Nobody did anything wrong. The phone just got there first.\n\nThe tip: pick one night a week together, and put the phones in another room. Not on silent. Not face down. Another room.\n\nSome weeks you’ll only talk, and that counts. The point is that you’re actually there.\n\nSend this to your person. Then put the phone down. 🤍",
+    "x": "One night a week, phones in another room.\n\nSome weeks you’ll only talk, and that counts. 📵",
+    "tiktok_title": "One night a week, no phones",
+    "tiktok": "Same bed, two screens? Pick one night a week, phones in another room. Some weeks you’ll only talk, and that counts. 📵 #IntimovaTips #Couples #DateNight #Intimova"
+  },
+  "safety": {
+    "explicit": false,
+    "health_claim": false,
+    "clear_faces": false
+  },
+  "ai_generated": false
+}
