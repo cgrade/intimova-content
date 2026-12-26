@@ -1381,5 +1381,35 @@
       "url": "https://github.com/cgrade/intimova-content/issues/80",
       "at": "2026-12-25T18:31:50.679Z"
     }
+  },
+  "2026-12-26-tip-slow-the-start": {
+    "instagram": {
+      "attempts": 1,
+      "last_try": "2026-12-26T18:31:50.819Z",
+      "done": true,
+      "at": "2026-12-26T18:32:34.179Z",
+      "id": "18121624865120055"
+    },
+    "facebook": {
+      "attempts": 1,
+      "last_try": "2026-12-26T18:32:34.180Z",
+      "done": true,
+      "at": "2026-12-26T18:32:43.863Z",
+      "id": "807405089406641_1526382752926973"
+    },
+    "telegram": {
+      "attempts": 1,
+      "last_try": "2026-12-26T18:32:43.863Z",
+      "done": true,
+      "at": "2026-12-26T18:32:45.896Z",
+      "id": "285"
+    },
+    "tiktok_manual": {
+      "attempts": 1,
+      "notified": true,
+      "issue": 82,
+      "url": "https://github.com/cgrade/intimova-content/issues/82",
+      "at": "2026-12-26T18:32:46.442Z"
+    }
   }
 }
