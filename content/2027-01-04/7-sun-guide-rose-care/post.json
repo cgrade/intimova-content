@@ -1,0 +1,67 @@
+{
+  "id": "2027-01-10-guide-rose-care",
+  "format": "carousel",
+  "pillar": "Product guide",
+  "library": "rose-air-pulse-care",
+  "product": {
+    "slug": "rose-air-pulse",
+    "price": 25000
+  },
+  "publish_at": "2027-01-10T19:30:00+01:00",
+  "platforms": [
+    "instagram",
+    "facebook",
+    "x",
+    "tiktok",
+    "telegram"
+  ],
+  "series_label": "PRODUCT GUIDE",
+  "last_footer": "DISCREET DELIVERY · INTIMOVA.NG",
+  "slides": [
+    {
+      "type": "cover",
+      "headline": "Look after it, *and it looks after you.*",
+      "lead": "A care guide for the Rose. Swipe."
+    },
+    {
+      "type": "product",
+      "slug": "rose-air-pulse",
+      "name": "The Rose — Air-Pulse",
+      "headline": "Body-safe silicone. *Fully rechargeable.*",
+      "price": 25000
+    },
+    {
+      "type": "text",
+      "kicker": "AFTER EACH USE",
+      "headline": "Rinse, *then let it air-dry.*",
+      "body": "Rinse the silicone head with warm water and a mild, fragrance-free toy cleaner after each use, then let it air-dry. Non-porous silicone is easy to keep clean.",
+      "note": "Details from the product page on intimova.ng."
+    },
+    {
+      "type": "text",
+      "kicker": "CHARGE AND GLIDE",
+      "headline": "Charge fully first. *Water-based lube only.*",
+      "body": "Give it a full charge before the first use, and start on the lowest setting. Pair it with water-based lubricant to protect the silicone. The travel lock keeps it from switching on in your bag.",
+      "note": "Details from the product page on intimova.ng."
+    },
+    {
+      "type": "takeaway",
+      "kicker": "DISCREET DELIVERY",
+      "headline": "Plain, unbranded packaging. *Always.*",
+      "lead": "₦25,000 (was ₦32,000). Delivery from ₦6,000, quoted exactly at checkout. Wrong or faulty? Tell us within 7 days of delivery and we put it right."
+    }
+  ],
+  "captions": {
+    "instagram": "Look after it, and it looks after you. 🌹\n\nA care guide for The Rose — Air-Pulse:\n\n• After each use: rinse the silicone head with warm water and a mild, fragrance-free toy cleaner, then let it air-dry.\n• Charge it fully before the first use, and start on the lowest setting.\n• Water-based lubricant only, to protect the silicone.\n• The travel lock keeps it from switching on in your bag.\n\nBody-safe silicone and ABS, phthalate-free as stated by the manufacturer, fully rechargeable.\n\n₦25,000 at intimova.ng, down from ₦32,000. Delivered nationwide in plain, unbranded packaging. Link in bio.\n\n#Intimova #SexualWellness #SelfCare #BodySafe #PleasureIsSelfCare #NoShame",
+    "facebook": "Look after it, and it looks after you. 🌹\n\nA care guide for The Rose — Air-Pulse:\n\n• After each use: rinse the silicone head with warm water and a mild, fragrance-free toy cleaner, then let it air-dry.\n• Charge it fully before the first use, and start on the lowest setting.\n• Water-based lubricant only, to protect the silicone.\n• The travel lock keeps it from switching on in your bag.\n\nBody-safe silicone and ABS, phthalate-free as stated by the manufacturer.\n\n₦25,000, down from ₦32,000, delivered nationwide in plain, unbranded packaging: https://intimova.ng/product/rose-air-pulse",
+    "x": "Caring for your Rose:\n\nRinse with warm water and a mild toy cleaner, air-dry. Charge fully first. Water-based lube only.\n\nPlain, unbranded delivery nationwide. 🌹",
+    "tiktok_title": "How to look after your Rose",
+    "tiktok": "Rinse with warm water and a mild, fragrance-free toy cleaner, air-dry, charge fully first, water-based lube only. Plain delivery nationwide. 🌹 #Intimova #SexualWellness #SelfCare"
+  },
+  "safety": {
+    "explicit": false,
+    "health_claim": false,
+    "clear_faces": false
+  },
+  "ai_generated": false
+}

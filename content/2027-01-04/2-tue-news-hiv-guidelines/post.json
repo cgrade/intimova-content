@@ -1,0 +1,79 @@
+{
+  "id": "2027-01-05-news-hiv-guidelines",
+  "format": "carousel",
+  "pillar": "Body and health facts",
+  "news": {
+    "headline": "FG unveils guidelines to close gaps in HIV, hepatitis, STI response",
+    "outlet": "The Guardian (Nigeria)",
+    "published": "2026-12-24",
+    "url": "https://guardian.ng/features/health/fg-unveils-guidelines-to-close-gaps-in-hiv-hepatitis-sti-response/"
+  },
+  "publish_at": "2027-01-05T19:30:00+01:00",
+  "platforms": [
+    "instagram",
+    "facebook",
+    "x",
+    "tiktok",
+    "telegram"
+  ],
+  "series_label": "IN THE NEWS · HEALTH",
+  "last_footer": "DISCREET DELIVERY · INTIMOVA.NG",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "IN THE NEWS",
+      "headline": "When did you last *know your status?*",
+      "lead": "Nigeria has new HIV and STI guidelines. Swipe."
+    },
+    {
+      "type": "fact",
+      "number": "9",
+      "statement": "new national policy and technical documents on HIV, viral hepatitis and STIs, unveiled by the Federal Government at a summit in Abuja.",
+      "detail": "The Guardian reports they aim to standardise interventions and improve service delivery.",
+      "source": "Source: The Guardian (Nigeria), 24 Dec 2026."
+    },
+    {
+      "type": "fact",
+      "number": "10,933",
+      "statement": "initiations of lenacapavir recorded by NASCP-led interventions across eight states and the FCT.",
+      "detail": "Figures from Dr Adebobola Bashorun, NASCP National Coordinator.",
+      "source": "Source: NASCP figures, reported by The Guardian (Nigeria), 24 Dec 2026."
+    },
+    {
+      "type": "text",
+      "kicker": "WHAT IT MEANS",
+      "headline": "More options are arriving. *Not in every state yet.*",
+      "body": "Bashorun also said 14 states had supported the introduction of long-acting cabotegravir “for HIV prevention”. The new documents emphasise “prevention, testing and treatment”. What’s on offer still depends on where you live.",
+      "note": "Source: NASCP figures, reported by The Guardian (Nigeria), 24 Dec 2026."
+    },
+    {
+      "type": "text",
+      "kicker": "ONE PRACTICAL STEP",
+      "headline": "Get tested. *Ask what’s available near you.*",
+      "body": "A doctor or health facility can test you privately and tell you which options exist in your state, and whether they suit you. Asking is looking after yourself, not a confession.",
+      "note": "Source: The Guardian (Nigeria), 24 Dec 2026."
+    },
+    {
+      "type": "takeaway",
+      "kicker": "THE TAKEAWAY",
+      "headline": "Caring about your sexual health *is part of enjoying it.*",
+      "lead": "Send this to the friend who’s been putting off that test."
+    }
+  ],
+  "captions": {
+    "instagram": "When did you last know your status? 🤍\n\nThe Federal Government has unveiled nine new national policy and technical documents on HIV, viral hepatitis and STIs, at a summit in Abuja, The Guardian reported on 24 Dec 2026.\n\nNASCP National Coordinator Dr Adebobola Bashorun said NASCP-led interventions had recorded 10,933 initiations of lenacapavir across eight states and the FCT, and that 14 states had supported the introduction of long-acting cabotegravir “for HIV prevention”.\n\nWhat it means for you: more options are arriving, but not in every state yet. A doctor or health facility can test you privately and tell you what’s available where you live, and whether it suits you.\n\nCaring about your sexual health is part of enjoying it. No shame in asking.\n\nSource: The Guardian (Nigeria), 24 Dec 2026.\n\n#InTheNews #SexualHealth #KnowYourStatus #HIVTesting #NoShame #Intimova",
+    "facebook": "When did you last know your status? 🤍\n\nThe Federal Government has unveiled nine new national policy and technical documents on HIV, viral hepatitis and STIs, at a summit in Abuja, The Guardian reported on 24 Dec 2026.\n\nNASCP National Coordinator Dr Adebobola Bashorun said NASCP-led interventions had recorded 10,933 initiations of lenacapavir across eight states and the FCT, and that 14 states had supported the introduction of long-acting cabotegravir “for HIV prevention”.\n\nMore options are arriving, but not in every state yet. A doctor or health facility can test you privately and tell you what’s available where you live.\n\nSource: The Guardian (Nigeria), 24 Dec 2026: https://guardian.ng/features/health/fg-unveils-guidelines-to-close-gaps-in-hiv-hepatitis-sti-response/",
+    "x": "Nigeria has 9 new national documents on HIV, hepatitis and STIs, and 10,933 lenacapavir initiations across 8 states and the FCT (NASCP, via The Guardian, 24 Dec).\n\nWhen did you last know your status? Ask a health facility. 🤍",
+    "tiktok_title": "Nigeria’s new HIV and STI guidelines",
+    "tiktok": "9 new national documents on HIV, hepatitis and STIs, and 10,933 lenacapavir initiations across 8 states and the FCT (NASCP, via The Guardian, 24 Dec 2026). Get tested, ask what’s available near you. #InTheNews #SexualHealth #KnowYourStatus #Intimova"
+  },
+  "safety": {
+    "explicit": false,
+    "health_claim": true,
+    "health_sources": [
+      "https://guardian.ng/features/health/fg-unveils-guidelines-to-close-gaps-in-hiv-hepatitis-sti-response/"
+    ],
+    "clear_faces": false
+  },
+  "ai_generated": false
+}

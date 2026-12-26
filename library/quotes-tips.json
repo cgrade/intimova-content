@@ -93,6 +93,42 @@
       "text": "Say what you want out loud. *Even if only to yourself first.*"
     },
     {
+      "id": "q-honest-wanting",
+      "kind": "quote",
+      "status": "ready",
+      "text": "Wanting more isn’t greedy. *It’s honest.*"
+    },
+    {
+      "id": "q-no-audience",
+      "kind": "quote",
+      "status": "ready",
+      "text": "Your pleasure doesn’t need an audience *to be real.*"
+    },
+    {
+      "id": "q-unlearn",
+      "kind": "quote",
+      "status": "ready",
+      "text": "What you were taught to hide, *you’re allowed to unlearn.*"
+    },
+    {
+      "id": "q-your-pace",
+      "kind": "quote",
+      "status": "ready",
+      "text": "Your pace is the right pace. *Nobody else gets a vote.*"
+    },
+    {
+      "id": "q-start-again",
+      "kind": "quote",
+      "status": "ready",
+      "text": "You can start again *as many times as it takes.*"
+    },
+    {
+      "id": "q-own-house",
+      "kind": "quote",
+      "status": "ready",
+      "text": "Don’t hide in your own house. *Or your own body.*"
+    },
+    {
       "id": "t-ya-first-toy-no-guilt",
       "kind": "tip",
       "status": "ready",

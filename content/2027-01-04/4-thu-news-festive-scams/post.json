@@ -1,0 +1,76 @@
+{
+  "id": "2027-01-07-news-festive-scams",
+  "format": "carousel",
+  "pillar": "Shop and trust",
+  "news": {
+    "headline": "Consumers urged to be vigilant as festive-season online scams rise",
+    "outlet": "EWN (Eyewitness News)",
+    "published": "2026-12-21",
+    "url": "https://www.ewn.co.za/2026/12/21/consumers-urged-to-be-vigilant-as-festive-season-online-scams-rise"
+  },
+  "publish_at": "2027-01-07T19:30:00+01:00",
+  "platforms": [
+    "instagram",
+    "facebook",
+    "x",
+    "tiktok",
+    "telegram"
+  ],
+  "series_label": "IN THE NEWS · SHOP SAFE",
+  "last_footer": "DISCREET DELIVERY · INTIMOVA.NG",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "IN THE NEWS · SOUTH AFRICA",
+      "headline": "A text says your parcel needs a fee. *Pay or pause?*",
+      "lead": "Online scams rose over the festive season. Swipe."
+    },
+    {
+      "type": "text",
+      "kicker": "THE NEWS",
+      "headline": "“Many scams no longer require criminals *to steal your money directly.*”",
+      "body": "That’s fraud risk expert Caryn Gilmour, urging shoppers in South Africa to stay vigilant as festive-season online scams rise. She named seven risks to watch for, EWN reports.",
+      "note": "Source: EWN (South Africa), 21 Dec 2026."
+    },
+    {
+      "type": "text",
+      "kicker": "THE RED FLAGS",
+      "headline": "Too-good deals. Fake stores. *‘Act now’ pressure.*",
+      "body": "Her list includes holiday deals that seem too good to be true, fake online stores, courier messages asking for delivery fees, bank impersonation, and pressure to act immediately. “Scammers often create professional-looking websites and social media advertisements to make fraudulent offers appear legitimate.”",
+      "note": "Source: EWN (South Africa), 21 Dec 2026."
+    },
+    {
+      "type": "text",
+      "kicker": "WHAT TO DO",
+      "headline": "Check first. *Then tap.*",
+      "body": "Verify the retailer. Check any courier payment request against your official tracking details. And never share your PIN, banking password or OTP: “Your bank will never ask for your PIN, banking password or One-Time PIN (OTP).”",
+      "note": "Source: EWN (South Africa), 21 Dec 2026."
+    },
+    {
+      "type": "text",
+      "kicker": "HOW INTIMOVA DOES IT",
+      "headline": "Your delivery fee is quoted *at checkout.*",
+      "body": "On intimova.ng, delivery starts from ₦6,000 and is quoted exactly at checkout, once we know your state. Intimova trades as Intimova Hub, registered with the CAC as BN-9723657. And a real person answers on WhatsApp if anything looks off.",
+      "note": "From intimova.ng."
+    },
+    {
+      "type": "takeaway",
+      "kicker": "THE TAKEAWAY",
+      "headline": "Pressure is the red flag. *Pause, then check.*",
+      "lead": "Send this to the friend who pays first and asks later."
+    }
+  ],
+  "captions": {
+    "instagram": "A text says your parcel needs a fee. Pay or pause? 📦\n\nIn South Africa, fraud risk expert Caryn Gilmour urged shoppers to stay vigilant as festive-season online scams rise, EWN reported on 21 Dec 2026. “Many scams no longer require criminals to steal your money directly,” she said.\n\nThe red flags on her list: holiday deals that seem too good to be true, fake online stores, courier messages asking for delivery fees, bank impersonation, and pressure to act immediately.\n\nWhat to do: verify the retailer, check any courier payment request against your official tracking details, and never share your PIN, banking password or OTP. “Your bank will never ask for your PIN, banking password or One-Time PIN (OTP).”\n\nAt Intimova, the delivery fee (from ₦6,000) is quoted exactly at checkout on intimova.ng, once we know your state. We trade as Intimova Hub, registered with the CAC as BN-9723657, and a real person answers on WhatsApp.\n\nPressure is the red flag. Pause, then check.\n\nSource: EWN (South Africa), 21 Dec 2026.\n\n#InTheNews #ShopSafe #OnlineShopping #ScamAlert #Intimova",
+    "facebook": "A text says your parcel needs a fee. Pay or pause? 📦\n\nIn South Africa, fraud risk expert Caryn Gilmour urged shoppers to stay vigilant as festive-season online scams rise, EWN reported on 21 Dec 2026. “Many scams no longer require criminals to steal your money directly,” she said.\n\nThe red flags: deals that seem too good to be true, fake online stores, courier messages asking for delivery fees, bank impersonation, and pressure to act immediately.\n\nVerify the retailer, check courier payment requests against your official tracking details, and never share your PIN, banking password or OTP.\n\nAt Intimova, the delivery fee is quoted exactly at checkout on intimova.ng. We trade as Intimova Hub, registered with the CAC as BN-9723657, and a real person answers on WhatsApp.\n\nSource: EWN, 21 Dec 2026: https://www.ewn.co.za/2026/12/21/consumers-urged-to-be-vigilant-as-festive-season-online-scams-rise",
+    "x": "Courier text asking for a “delivery fee”? Fake store with a too-good deal? Pressure to pay now?\n\nAll on a fraud expert’s festive scam list (EWN, South Africa, 21 Dec).\n\nPause, then check. Never share your PIN or OTP. 📦",
+    "tiktok_title": "Parcel fee text: pay or pause?",
+    "tiktok": "Courier texts asking for delivery fees, fake stores, ‘act now’ pressure: red flags from a fraud expert (EWN, South Africa, 21 Dec 2026). Pause, then check. Never share your PIN or OTP. #InTheNews #ShopSafe #ScamAlert #Intimova"
+  },
+  "safety": {
+    "explicit": false,
+    "health_claim": false,
+    "clear_faces": false
+  },
+  "ai_generated": false
+}

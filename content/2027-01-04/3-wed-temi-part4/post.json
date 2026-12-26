@@ -1,0 +1,274 @@
+{
+  "id": "2027-01-06-temi-part4",
+  "format": "reel",
+  "pillar": "Intimova Stories",
+  "series": "Temi, part 4",
+  "library": "temi-4",
+  "publish_at": "2027-01-06T19:30:00+01:00",
+  "platforms": [
+    "instagram",
+    "facebook",
+    "x",
+    "tiktok",
+    "telegram"
+  ],
+  "story": {
+    "label": "INTIMOVA STORIES · TEMI",
+    "max_seconds": 179.5,
+    "end_seconds": 3,
+    "cover_at": 3,
+    "scenes": [
+      {
+        "lines": [
+          {
+            "style": "hook",
+            "text": "The box was on the kitchen table."
+          },
+          {
+            "style": "sub",
+            "text": "Right next to Aunty’s Bible."
+          }
+        ]
+      },
+      {
+        "lines": [
+          {
+            "text": "Temi stopped in the doorway, headscarf half-tied, and every drop of blood in her body rushed to her face."
+          },
+          {
+            "text": "Aunty Bolanle stood at the stove stirring pap, humming the same hymn from the corridor, as if nothing in the world had changed."
+          },
+          {
+            "text": "“Good morning, Aunty.” It came out very small."
+          }
+        ]
+      },
+      {
+        "lines": [
+          {
+            "text": "*“Sit,”* said Aunty, without turning round."
+          },
+          {
+            "text": "Temi sat. The box sat between them like a third person at breakfast."
+          },
+          {
+            "text": "She waited for the sermon. She had heard it in her head a hundred times since she was fifteen. *Shameless. Foolish. What would your mother say?*"
+          }
+        ]
+      },
+      {
+        "cue": "pulse",
+        "lines": [
+          {
+            "text": "Aunty poured two cups of tea and lowered herself into the chair opposite, slowly, the way her knees made her these days."
+          },
+          {
+            "text": "She laid one hand on the box. Not snatching it. Resting on it."
+          },
+          {
+            "text": "“I was looking for a needle and thread,” she said. “I wasn’t searching. But I didn’t put it back either. I sat with it for an hour.”"
+          }
+        ]
+      },
+      {
+        "lines": [
+          {
+            "text": "“An hour?” Temi whispered."
+          },
+          {
+            "text": "“An hour. Thinking about a girl in Ibadan. Twenty-six years old. Your age.”"
+          }
+        ]
+      },
+      {
+        "lines": [
+          {
+            "text": "The hymn had stopped. The kitchen was so quiet Temi could hear the generator next door."
+          },
+          {
+            "style": "big",
+            "slow": true,
+            "cue": "turn",
+            "text": "*“When I was twenty-six, they told me wanting was a sin. And I believed them for thirty years.”*"
+          }
+        ]
+      },
+      {
+        "lines": [
+          {
+            "text": "Aunty’s voice didn’t shake. Her hands did."
+          },
+          {
+            "text": "“I married a good man. I lay beside him for twenty-two years and never once told him what I liked. I didn’t know. I was too ashamed to find out.”"
+          },
+          {
+            "style": "punch",
+            "slow": true,
+            "text": "“By the time I stopped being ashamed, he was gone.”"
+          }
+        ]
+      },
+      {
+        "lines": [
+          {
+            "text": "Temi reached across the table. For the first time in her life, she held her aunt’s hand like a friend’s."
+          },
+          {
+            "text": "“Aunty, I’m so sorry.”"
+          },
+          {
+            "text": "“Don’t be sorry for me. Just don’t *become* me.”"
+          }
+        ]
+      },
+      {
+        "cue": "heat",
+        "lines": [
+          {
+            "text": "Aunty slid the box across the table until it touched Temi’s fingers."
+          },
+          {
+            "text": "“I heard you laughing that night, you know. Alone. After midnight.” Temi wanted the floor to open and swallow her whole."
+          },
+          {
+            "text": "“And on Saturday, I came back early. I heard you tell that boy *slower.* My heart nearly jumped out of my chest.”"
+          },
+          {
+            "text": "A pause. Then, very dry: *“He listens. Keep him.”*"
+          }
+        ]
+      },
+      {
+        "lines": [
+          {
+            "text": "Temi laughed, then cried, then laughed again, both hands over her face, and Aunty laughed with her until the pap nearly burned."
+          }
+        ]
+      },
+      {
+        "cue": "peak",
+        "lines": [
+          {
+            "text": "At the doorway, cup in hand, Aunty turned back one last time."
+          },
+          {
+            "style": "punch",
+            "slow": true,
+            "text": "*“This is your room. Your body. Your house.”*"
+          },
+          {
+            "style": "big",
+            "slow": true,
+            "text": "*“Don’t hide in your own house.”*"
+          }
+        ]
+      },
+      {
+        "lines": [
+          {
+            "text": "Aunty went back to Ibadan that afternoon, with a flask of Temi’s stew and a promise to call every Sunday."
+          },
+          {
+            "text": "At the gate she squeezed Temi’s hand and whispered, “Live the thirty years I didn’t.” Then the car was gone."
+          }
+        ]
+      },
+      {
+        "lines": [
+          {
+            "text": "Temi stood at the gate long after the dust had settled."
+          },
+          {
+            "text": "Then she went back inside, opened every window in the flat, and let the harmattan breeze blow straight through."
+          }
+        ]
+      },
+      {
+        "lines": [
+          {
+            "text": "That night, Seun came over. The suitcase was gone from the corridor, and the flat felt twice as big."
+          },
+          {
+            "text": "She didn’t lock the drawer. She set the box on her shelf in plain sight, like a book she was proud of."
+          }
+        ]
+      },
+      {
+        "lines": [
+          {
+            "text": "He noticed it. Raised one eyebrow. “Is that…?”"
+          },
+          {
+            "text": "*“Mine,”* she said. “And I’m done hiding it.”"
+          }
+        ]
+      },
+      {
+        "lines": [
+          {
+            "text": "He laughed. Not at her. With her, like she’d told him a secret worth keeping."
+          },
+          {
+            "text": "“Good,” he said softly. “I like you like this.”"
+          }
+        ]
+      },
+      {
+        "lines": [
+          {
+            "text": "He crossed the room slowly, the way she’d taught him, and kissed her like a question."
+          },
+          {
+            "text": "This time she answered without performing. Breath before words. Warmth rising slow and total, like Lagos heat at noon."
+          },
+          {
+            "text": "She told him what she wanted. Out loud. Without apology. And he listened, every single time."
+          }
+        ]
+      },
+      {
+        "lines": [
+          {
+            "text": "Later, he slept. She didn’t, not yet."
+          },
+          {
+            "text": "She lay in the soft dark, one hand over her heartbeat, the way she had that very first night."
+          },
+          {
+            "text": "She thought of a girl in Ibadan who waited thirty years. And a woman in Yaba who didn’t have to."
+          }
+        ]
+      },
+      {
+        "lines": [
+          {
+            "text": "She didn’t owe anyone her shame. Not her aunt. Not a man. Not the old voice in her head."
+          },
+          {
+            "style": "punch",
+            "slow": true,
+            "text": "*She chose herself. And it felt like coming home.*"
+          }
+        ]
+      }
+    ],
+    "end": {
+      "kicker": "TEMI · THE END",
+      "line": "A new story starts next week. Follow so you don’t miss it.",
+      "url": "INTIMOVA.NG"
+    }
+  },
+  "captions": {
+    "instagram": "“Don’t hide in your own house.” 🕯️\n\nIntimova Stories · Temi, Part 4: Bolanle. The finale.\n\nThe box was on the kitchen table, next to Aunty’s Bible. Temi waited for the sermon. Instead, her aunt told her a story: at 26 she was told wanting was a sin, and she believed it for thirty years.\n\n“Don’t be sorry for me. Just don’t become me.”\n\nThat night, Temi put the box on her shelf in plain sight, and chose herself.\n\nThank you for following Temi from the first parcel to the last page. A new story starts next week.\n\nWho in your life taught you that wanting was wrong? You’re allowed to unlearn it. 👇\n\n#IntimovaStories #LoveStory #RomanceReads #NaijaRomance #NoShame #SelfLove #Intimova",
+    "facebook": "“Don’t hide in your own house.” 🕯️\n\nIntimova Stories · Temi, Part 4: Bolanle. The finale.\n\nThe box was on the kitchen table, next to Aunty’s Bible. Temi waited for the sermon. Instead, her aunt told her a story: at 26 she was told wanting was a sin, and she believed it for thirty years.\n\n“Don’t be sorry for me. Just don’t become me.”\n\nThat night, Temi put the box on her shelf in plain sight, and chose herself.\n\nThank you for following Temi from the first parcel to the last page. A new story starts next week.\n\nWho taught you that wanting was wrong? You’re allowed to unlearn it. 👇",
+    "x": "The box was on the kitchen table, next to Aunty’s Bible.\n\nShe waited for the sermon. Instead: “When I was twenty-six, they told me wanting was a sin.”\n\n“Don’t hide in your own house.”\n\nTemi · Part 4, the finale.",
+    "tiktok_title": "Don’t hide in your own house. Temi · Part 4",
+    "tiktok": "She waited for the sermon. Instead, her aunt said: “When I was twenty-six, they told me wanting was a sin.” Don’t hide in your own house. Temi · Part 4, the finale. #IntimovaStories #BookTok #RomanceBooks #NaijaRomance #Intimova"
+  },
+  "safety": {
+    "explicit": false,
+    "health_claim": false,
+    "clear_faces": false
+  },
+  "ai_generated": false
+}
