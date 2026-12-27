@@ -1411,5 +1411,35 @@
       "url": "https://github.com/cgrade/intimova-content/issues/82",
       "at": "2026-12-26T18:32:46.442Z"
     }
+  },
+  "2026-12-27-guide-bullet-which": {
+    "instagram": {
+      "attempts": 1,
+      "last_try": "2026-12-27T18:31:50.836Z",
+      "done": true,
+      "at": "2026-12-27T18:32:37.544Z",
+      "id": "17902615938410906"
+    },
+    "facebook": {
+      "attempts": 1,
+      "last_try": "2026-12-27T18:32:37.544Z",
+      "done": true,
+      "at": "2026-12-27T18:32:48.400Z",
+      "id": "807405089406641_1527450902820158"
+    },
+    "telegram": {
+      "attempts": 1,
+      "last_try": "2026-12-27T18:32:48.401Z",
+      "done": true,
+      "at": "2026-12-27T18:32:50.291Z",
+      "id": "290"
+    },
+    "tiktok_manual": {
+      "attempts": 1,
+      "notified": true,
+      "issue": 83,
+      "url": "https://github.com/cgrade/intimova-content/issues/83",
+      "at": "2026-12-27T18:32:50.871Z"
+    }
   }
 }
