@@ -1441,5 +1441,35 @@
       "url": "https://github.com/cgrade/intimova-content/issues/83",
       "at": "2026-12-27T18:32:50.871Z"
     }
+  },
+  "2026-12-28-myth-vaseline": {
+    "instagram": {
+      "attempts": 1,
+      "last_try": "2026-12-28T18:31:40.340Z",
+      "done": true,
+      "at": "2026-12-28T18:32:19.845Z",
+      "id": "18085853747400770"
+    },
+    "facebook": {
+      "attempts": 1,
+      "last_try": "2026-12-28T18:32:19.846Z",
+      "done": true,
+      "at": "2026-12-28T18:32:34.058Z",
+      "id": "807405089406641_1528560266042555"
+    },
+    "telegram": {
+      "attempts": 1,
+      "last_try": "2026-12-28T18:32:34.059Z",
+      "done": true,
+      "at": "2026-12-28T18:32:36.036Z",
+      "id": "295"
+    },
+    "tiktok_manual": {
+      "attempts": 1,
+      "notified": true,
+      "issue": 84,
+      "url": "https://github.com/cgrade/intimova-content/issues/84",
+      "at": "2026-12-28T18:32:36.689Z"
+    }
   }
 }
