@@ -1471,5 +1471,35 @@
       "url": "https://github.com/cgrade/intimova-content/issues/84",
       "at": "2026-12-28T18:32:36.689Z"
     }
+  },
+  "2026-12-29-carousel-bringing-up-toys": {
+    "instagram": {
+      "attempts": 1,
+      "last_try": "2026-12-29T18:31:52.201Z",
+      "done": true,
+      "at": "2026-12-29T18:32:27.570Z",
+      "id": "18182333503452720"
+    },
+    "facebook": {
+      "attempts": 1,
+      "last_try": "2026-12-29T18:32:27.571Z",
+      "done": true,
+      "at": "2026-12-29T18:32:39.340Z",
+      "id": "807405089406641_1529617275936854"
+    },
+    "telegram": {
+      "attempts": 1,
+      "last_try": "2026-12-29T18:32:39.340Z",
+      "done": true,
+      "at": "2026-12-29T18:32:40.607Z",
+      "id": "300"
+    },
+    "tiktok_manual": {
+      "attempts": 1,
+      "notified": true,
+      "issue": 85,
+      "url": "https://github.com/cgrade/intimova-content/issues/85",
+      "at": "2026-12-29T18:32:41.165Z"
+    }
   }
 }
