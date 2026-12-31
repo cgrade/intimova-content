@@ -1531,5 +1531,35 @@
       "url": "https://github.com/cgrade/intimova-content/issues/86",
       "at": "2026-12-30T18:33:20.172Z"
     }
+  },
+  "2026-12-31-ask-finish-too-fast": {
+    "instagram": {
+      "attempts": 1,
+      "last_try": "2026-12-31T18:31:27.737Z",
+      "done": true,
+      "at": "2026-12-31T18:32:11.944Z",
+      "id": "18058560089818620"
+    },
+    "facebook": {
+      "attempts": 1,
+      "last_try": "2026-12-31T18:32:11.945Z",
+      "done": true,
+      "at": "2026-12-31T18:32:23.882Z",
+      "id": "807405089406641_1531895849042330"
+    },
+    "telegram": {
+      "attempts": 1,
+      "last_try": "2026-12-31T18:32:23.883Z",
+      "done": true,
+      "at": "2026-12-31T18:32:25.656Z",
+      "id": "307"
+    },
+    "tiktok_manual": {
+      "attempts": 1,
+      "notified": true,
+      "issue": 87,
+      "url": "https://github.com/cgrade/intimova-content/issues/87",
+      "at": "2026-12-31T18:32:26.324Z"
+    }
   }
 }
