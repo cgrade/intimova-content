@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-26T12:57:57.249Z",
+  "fetched_at": "2027-01-01T05:06:49.074Z",
   "products": {
     "rose-air-pulse": {
       "slug": "rose-air-pulse",
@@ -10,8 +10,7 @@
       "availability": "InStock",
       "url": "https://intimova.ng/product/rose-air-pulse",
       "images": [
-        "https://tzpxtkfosjdjnrejordi.supabase.co/storage/v1/object/public/intimova/uploads/mr6d35z3-h2347r.jpg",
-        "https://tzpxtkfosjdjnrejordi.supabase.co/storage/v1/object/public/intimova/uploads/mr6d3chf-64s8iu.jpg"
+        "https://tzpxtkfosjdjnrejordi.supabase.co/storage/v1/object/public/intimova/uploads/mr6d35z3-h2347r.jpg"
       ]
     },
     "rose-flutter": {
