@@ -1561,5 +1561,35 @@
       "url": "https://github.com/cgrade/intimova-content/issues/87",
       "at": "2026-12-31T18:32:26.324Z"
     }
+  },
+  "2027-01-01-quote-body-is-home": {
+    "instagram": {
+      "attempts": 1,
+      "last_try": "2027-01-01T18:31:46.178Z",
+      "done": true,
+      "at": "2027-01-01T18:32:06.757Z",
+      "id": "18189191263437792"
+    },
+    "facebook": {
+      "attempts": 1,
+      "last_try": "2027-01-01T18:32:06.758Z",
+      "done": true,
+      "at": "2027-01-01T18:32:10.341Z",
+      "id": "807405089406641_1533116275586954"
+    },
+    "telegram": {
+      "attempts": 1,
+      "last_try": "2027-01-01T18:32:10.342Z",
+      "done": true,
+      "at": "2027-01-01T18:32:11.489Z",
+      "id": "313"
+    },
+    "tiktok_manual": {
+      "attempts": 1,
+      "notified": true,
+      "issue": 88,
+      "url": "https://github.com/cgrade/intimova-content/issues/88",
+      "at": "2027-01-01T18:32:11.958Z"
+    }
   }
 }
